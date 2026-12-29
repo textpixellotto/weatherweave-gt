@@ -1,0 +1,57 @@
+{
+  "native_blend_sha256": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "validator_sha256": "1560f6d79b03c406ddebd061f79f99d561d5946ca24736e570cd5f080de60819",
+  "blender": "4.5.3 LTS",
+  "calls": [
+    {
+      "fault": "none",
+      "actual_exit": 0,
+      "passed": 6,
+      "total": 6,
+      "failed": []
+    },
+    {
+      "fault": "lost-storage",
+      "actual_exit": 1,
+      "passed": 3,
+      "total": 6,
+      "failed": [
+        "181-frames-three-reservoirs",
+        "wind-and-density-counterfactuals",
+        "live-snow-mix-replaces-current-tick"
+      ]
+    },
+    {
+      "fault": "no-drain",
+      "actual_exit": 1,
+      "passed": 3,
+      "total": 6,
+      "failed": [
+        "181-frames-three-reservoirs",
+        "wind-and-density-counterfactuals",
+        "live-snow-mix-replaces-current-tick"
+      ]
+    },
+    {
+      "fault": "wrong-basin",
+      "actual_exit": 1,
+      "passed": 3,
+      "total": 6,
+      "failed": [
+        "181-frames-three-reservoirs",
+        "wind-and-density-counterfactuals",
+        "live-snow-mix-replaces-current-tick"
+      ]
+    },
+    {
+      "fault": "frozen-wind",
+      "actual_exit": 1,
+      "passed": 4,
+      "total": 6,
+      "failed": [
+        "native-editable-geometry",
+        "wind-and-density-counterfactuals"
+      ]
+    }
+  ]
+}

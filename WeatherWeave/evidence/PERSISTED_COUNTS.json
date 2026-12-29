@@ -1,0 +1,167 @@
+{
+  "scene_filename": "WeatherWeave.blend",
+  "file_sha256": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "blender_version": "4.5.3 LTS",
+  "fresh_saved_file_reopen": true,
+  "scene_objects": 269,
+  "all_objects": 269,
+  "editable_local_scene_objects": 269,
+  "objects_by_type": {
+    "CAMERA": 1,
+    "CURVE": 18,
+    "EMPTY": 1,
+    "FONT": 17,
+    "LIGHT": 4,
+    "MESH": 228
+  },
+  "materials_on_disk": 28,
+  "materials": [
+    {
+      "name": "Champagne anodized aluminium",
+      "users": 11
+    },
+    {
+      "name": "Deep enamel",
+      "users": 7
+    },
+    {
+      "name": "Fresh pearlescent snow",
+      "users": 6
+    },
+    {
+      "name": "Gauge red",
+      "users": 4
+    },
+    {
+      "name": "Glazed sea mosaic",
+      "users": 1
+    },
+    {
+      "name": "Honey window",
+      "users": 1
+    },
+    {
+      "name": "Luminous rain strokes",
+      "users": 10
+    },
+    {
+      "name": "Mint instrument lettering",
+      "users": 1
+    },
+    {
+      "name": "Satin nickel",
+      "users": 41
+    },
+    {
+      "name": "Shallow teal runoff",
+      "users": 4
+    },
+    {
+      "name": "Shelter lacquer",
+      "users": 2
+    },
+    {
+      "name": "Signal persimmon",
+      "users": 2
+    },
+    {
+      "name": "Slate paving",
+      "users": 33
+    },
+    {
+      "name": "Stratified midnight basalt",
+      "users": 13
+    },
+    {
+      "name": "WW Detail / charcoal enamel",
+      "users": 25
+    },
+    {
+      "name": "WW Detail / frost pearl",
+      "users": 18
+    },
+    {
+      "name": "WW Detail / graphite ceramic",
+      "users": 6
+    },
+    {
+      "name": "WW Detail / liquid blue",
+      "users": 7
+    },
+    {
+      "name": "WW Detail / milk porcelain",
+      "users": 4
+    },
+    {
+      "name": "WW Detail / orange indicator",
+      "users": 3
+    },
+    {
+      "name": "WW Detail / pale amber ink",
+      "users": 3
+    },
+    {
+      "name": "WW Detail / pale mint ink",
+      "users": 10
+    },
+    {
+      "name": "WW Detail / satin bronze",
+      "users": 22
+    },
+    {
+      "name": "WW Detail / sea-green enamel",
+      "users": 1
+    },
+    {
+      "name": "WX basin edge / petrol enamel",
+      "users": 15
+    },
+    {
+      "name": "WX catchment trim / satin ochre",
+      "users": 12
+    },
+    {
+      "name": "WX laminar study / glacier cyan",
+      "users": 1
+    },
+    {
+      "name": "WX porcelain / wet slate to frost",
+      "users": 1
+    }
+  ],
+  "node_groups": 4,
+  "node_groups_kind": [
+    {
+      "name": "WX / 01 · Lagrangian precipitation field",
+      "type": "GeometryNodeTree",
+      "nodes": 34,
+      "links": 42
+    },
+    {
+      "name": "WX / 02 · Crystal + rain glyphs",
+      "type": "GeometryNodeTree",
+      "nodes": 17,
+      "links": 20
+    },
+    {
+      "name": "WX / 03 • Surface water balance replay",
+      "type": "GeometryNodeTree",
+      "nodes": 64,
+      "links": 89
+    },
+    {
+      "name": "WX / 04 • Read outflow at three spillways",
+      "type": "GeometryNodeTree",
+      "nodes": 24,
+      "links": 25
+    }
+  ],
+  "images": 0,
+  "libraries": 0,
+  "timeline": [
+    1,
+    181
+  ],
+  "fps": 30,
+  "source_unchanged": true
+}

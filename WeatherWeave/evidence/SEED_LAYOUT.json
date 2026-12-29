@@ -1,0 +1,30 @@
+{
+  "bytes": "struct little-endian <i3f in ascending wx_seed; 192 base points",
+  "layout_sha256": "efb285b022ede3be4614691a597e0cd63c4618207e541852154b01ffe7a612c8",
+  "world_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}

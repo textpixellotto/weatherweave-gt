@@ -1,0 +1,47 @@
+{
+  "blend": "WeatherWeave.blend",
+  "sha256_before": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "sha256_after": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "validator_sha256": "0fdb4b4326d8f450f46d3f71dc3e0ebd90773dd6bbd8ff4d58bc8ea7488c7bb0",
+  "results": {
+    "changed-capture": {
+      "expected_group": "181-frame-all-samples-water-balance-and-ribbon-geometry",
+      "actual": "FAIL",
+      "reason": "frame 1 basin 0 sample 0 state: actual [0.0, 0.0001372913975501433, 1.6968599084066227e-05, 1.6968599084066227e-05, 0.00015425999299623072] expected [0.0, 0.0101595636, 0.0012556763999999998, 0.0012556763999999998, 0.011415239999999998]; error 0.01126098",
+      "exit": 1,
+      "caught": true,
+      "log": "changed-capture.log",
+      "json": "changed-capture.json"
+    },
+    "ground-muted": {
+      "expected_group": "native-repeat-zone-and-sampler-graph",
+      "actual": "FAIL",
+      "reason": "native GN stage is missing or disabled: 03 • Accumulation, melt and runoff",
+      "exit": 1,
+      "caught": true,
+      "log": "ground-muted.log",
+      "json": "ground-muted.json"
+    },
+    "ribbon-muted": {
+      "expected_group": "181-frame-all-samples-water-balance-and-ribbon-geometry",
+      "actual": "FAIL",
+      "reason": "frame 1 basin0 runoff ribbon point: actual [-1.8949999809265137, -0.6499999761581421, 0.24799999594688416] expected [-1.786353722584, -0.65, 0.24783417425896287]; error 0.108646258",
+      "exit": 1,
+      "caught": true,
+      "log": "ribbon-muted.log",
+      "json": "ribbon-muted.json"
+    },
+    "wrong-ground-driver": {
+      "expected_group": "native-repeat-zone-and-sampler-graph",
+      "actual": "FAIL",
+      "reason": "wrong ground driver source Density",
+      "exit": 1,
+      "caught": true,
+      "log": "wrong-ground-driver.log",
+      "json": "wrong-ground-driver.json"
+    }
+  },
+  "caught": 4,
+  "total": 4,
+  "source_unchanged": true
+}

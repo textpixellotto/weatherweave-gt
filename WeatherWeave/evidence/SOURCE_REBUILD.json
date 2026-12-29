@@ -1,0 +1,39 @@
+{
+  "scope": "New directory. Build core from scratch, load result and compose local original modules, then independently test re-opened rebuilt result. Functional equivalence tested; raw .blend bytes need not match.",
+  "blender": "4.5.3 LTS",
+  "original_frozen_blend_sha256": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "reconstructed_blend_sha256": "ea2b9700101a634613eece897f12db5aff1afb19826fb2afc98728b9b6b43e78",
+  "source_sha256": {
+    "build_weather.py": "6f08ca36dd4ceb8db24acc8c1bd7122f8775aa67073d3f0bc46bb8e66a06d636",
+    "ground_response.py": "6ad5cb1572987466146f57a039a6baa046fcf4182a0022225624c44b2ebfaa82",
+    "station_detail.py": "047d30bf21eb4afad5007c3ee1f3999f7adea459edff8737f011d64b9c0d2b87",
+    "compose_scene.py": "28850264c65a7c6a8d6ca47bee2bb463c346568813643501e38a5eff43df1b7d"
+  },
+  "weather_replay": {
+    "passed": 9,
+    "total": 9
+  },
+  "ground_replay": {
+    "passed": 6,
+    "total": 6
+  },
+  "rebuilt_weather_report_sha256": "6b094d6256c6e811345f2b04dae6ee13943009d60552220f1baabac24b909405",
+  "rebuilt_ground_report_sha256": "6f84e60b7a691a708248bd1d6aae6bf3525a7a6e340e827cfad2d3998f6b0956",
+  "observed_construction_process_after_save_before_close": {
+    "objects": 269,
+    "materials": 29,
+    "native_nodegroups": 4,
+    "external_images": 0,
+    "linked_libraries": 0
+  },
+  "observed_fresh_reopen": {
+    "scene_objects": 269,
+    "editable_local_scene_objects": 269,
+    "materials_on_disk": 28,
+    "node_groups": 4,
+    "images": 0,
+    "libraries": 0
+  },
+  "count_note": "The prior construction-process count (29) was an in-memory datablock count, not a persisted-file count. A genuine disabled-autoexec reopen of the rebuilt file confirms 28 persisted used materials, independently matching the delivered file. No assumption is made about which memory-only material was dropped.",
+  "fresh_reopen_report_sha256": "002ac358b7cb723b9ac7b1a257388ce584983389c97445096b9827ba5d492da9"
+}

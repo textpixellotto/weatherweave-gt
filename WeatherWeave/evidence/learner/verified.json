@@ -1,0 +1,125 @@
+{
+  "audit": "saved learner variant; read-only test of persistent answer",
+  "blend": "Learner_correct.blend",
+  "sha256_before": "0a037f2bbb0fa695b1ccdd6bead0b241a4ce79eba43b1ade4a3695fa93341ec8",
+  "groups": [
+    {
+      "group": "safe-background-reopen",
+      "status": "PASS",
+      "actual": {
+        "version": "4.5.3 LTS",
+        "autoexec_disabled": true,
+        "frames": [
+          1,
+          181
+        ],
+        "fps": 30
+      }
+    },
+    {
+      "group": "saved-answer-controls-and-original-animation",
+      "status": "PASS",
+      "actual": {
+        "Wind Drift": -0.8,
+        "Density": 0.5,
+        "original_mode_keys": [
+          [
+            1,
+            0.0
+          ],
+          [
+            31,
+            0.0
+          ],
+          [
+            91,
+            1.0
+          ],
+          [
+            121,
+            1.0
+          ],
+          [
+            181,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "group": "saved-derived-frame-61-actual-points",
+      "status": "PASS",
+      "actual": {
+        "frame": 61,
+        "particles": 96,
+        "rain": 48,
+        "snow": 48,
+        "max_coordinate_error": 5.658467614466645e-07
+      }
+    },
+    {
+      "group": "saved-realized-glyph-geometry",
+      "status": "PASS",
+      "actual": {
+        "vertices": 1728,
+        "polygons": 1824,
+        "glyphs": {
+          "realized_seed_groups": 96,
+          "checked_rain": 48,
+          "checked_snow": 48,
+          "max_bbox_center_error": 5.658467614466645e-07,
+          "max_snow_branch_extent_error": 3.7047956187932773e-07,
+          "rain_long_to_short_variance_range": [
+            40.8187679063513,
+            40.819172567753256
+          ],
+          "rain_max_axis_cross_correlation": 9.887241552626781e-06
+        }
+      }
+    },
+    {
+      "group": "saved-ground-derivation",
+      "status": "PASS",
+      "actual": {
+        "ground_samples": 351,
+        "max_state_error": 8.099305964792691e-08,
+        "max_balance_error": 8.195638656616211e-08,
+        "center_states": [
+          [
+            0.0,
+            0.06331747025251389,
+            0.4144443869590759,
+            0.007825754582881927,
+            0.47776177525520325
+          ],
+          [
+            0.0,
+            0.03836831822991371,
+            0.5106316804885864,
+            0.008999975398182869,
+            0.5489999651908875
+          ],
+          [
+            0.0,
+            0.018152084201574326,
+            0.370891273021698,
+            0.006377758923918009,
+            0.3890433609485626
+          ]
+        ]
+      }
+    },
+    {
+      "group": "immutable-saved-learner",
+      "status": "PASS",
+      "actual": {
+        "sha256": "0a037f2bbb0fa695b1ccdd6bead0b241a4ce79eba43b1ade4a3695fa93341ec8"
+      }
+    }
+  ],
+  "sha256_after": "0a037f2bbb0fa695b1ccdd6bead0b241a4ce79eba43b1ade4a3695fa93341ec8",
+  "summary": {
+    "passed": 6,
+    "total": 6
+  }
+}

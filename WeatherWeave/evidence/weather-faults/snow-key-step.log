@@ -1,0 +1,25 @@
+PASS safe-native-reopen
+PASS editable-seeds-independent-attributes
+FAIL native-GN-graph-controller-animation : Snow Mix interpolation must be linear
+FAIL 181-frame-full-density-analytic-flow : evaluated controls frame32: [0.0, 0.65, 1.0] != [0.016666666666666666, 0.65, 1.0]; err=0.0166666667
+FAIL derived-task-wind-minus08-density-half : evaluated controls frame61: [0.0, -0.8, 0.5] != [0.5, -0.8, 0.5]; err=0.5
+FAIL wind-density-boundary-replay : evaluated controls frame61: [0.0, -2.0, 1.0] != [0.5, -2.0, 1.0]; err=0.5
+FAIL realized-glyph-geometry-and-materials : f61 glyph topology: got 2304 vertices/3840 polygons, expected 3456/3648
+PASS resources-scene-editable-inputs
+PASS immutable-source
+SUMMARY {'passed': 4, 'total': 9}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
+Read blend: "WeatherWeave.blend"
+Traceback (most recent call last):
+  File "validate_weather.py", line 466, in <module>
+    main()
+  File "validate_weather.py", line 463, in main
+    need(output["summary"]["passed"]==output["summary"]["total"],"independent validation failed")
+  File "validate_weather.py", line 30, in need
+    if not ok: raise ValidationError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValidationError: independent validation failed
+
+Error: script failed, file: 'validate_weather.py', exiting.
+
+Blender quit

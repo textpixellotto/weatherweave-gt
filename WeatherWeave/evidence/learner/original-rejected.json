@@ -1,0 +1,52 @@
+{
+  "audit": "saved learner variant; read-only test of persistent answer",
+  "blend": "WeatherWeave.blend",
+  "sha256_before": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "groups": [
+    {
+      "group": "safe-background-reopen",
+      "status": "PASS",
+      "actual": {
+        "version": "4.5.3 LTS",
+        "autoexec_disabled": true,
+        "frames": [
+          1,
+          181
+        ],
+        "fps": 30
+      }
+    },
+    {
+      "group": "saved-answer-controls-and-original-animation",
+      "status": "FAIL",
+      "reason": "persisted learner controls: [0.65, 1.0] != [-0.8, 0.5]; err=1.45"
+    },
+    {
+      "group": "saved-derived-frame-61-actual-points",
+      "status": "FAIL",
+      "reason": "saved learner evaluated controls: [0.65, 1.0, 0.5] != [-0.8, 0.5, 0.5]; err=1.45"
+    },
+    {
+      "group": "saved-realized-glyph-geometry",
+      "status": "FAIL",
+      "reason": "learner full glyph output must be 1728 vertices/1824 polygons"
+    },
+    {
+      "group": "saved-ground-derivation",
+      "status": "FAIL",
+      "reason": "saved learner actual ground controls: actual [0.65, 1.0, 0.5] expected [-0.8, 0.5, 0.5]; error 1.45"
+    },
+    {
+      "group": "immutable-saved-learner",
+      "status": "PASS",
+      "actual": {
+        "sha256": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239"
+      }
+    }
+  ],
+  "sha256_after": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "summary": {
+    "passed": 2,
+    "total": 6
+  }
+}
