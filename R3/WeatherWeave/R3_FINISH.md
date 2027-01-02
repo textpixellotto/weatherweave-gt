@@ -1,0 +1,8 @@
+# WeatherWeave R3 | Native finish receipt
+- Frozen R2 package SHA256: 4e368ad733a7952e39e66b068e53463b12b8ff147e70f461947b2d8fb51ff08c; native R2 3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7.
+- Final native 4.5.3 SHA256: 9ed959491fc23c9248607956d112e6333eaaff082b42cc747b193d1d72b49e3a. Saved directly under Blender 4.5.3 LTS, fresh-reopened without version warning; Windows 4.5.17 reads the exact byte-identical file for GPU render only. No frames from the older R2 or stopped 4.5.17 candidate reused.
+- Core remains the original 351 points, 288 terrain faces, 192 precipitation seeds, previous 4 Geometry Nodes graphs, control timing and all attributes. Original core invariant digest matches R2 exactly. Original 9/9 + 6/6 + 8/8 + 6/6 native checks, positive and negative variants, rerun for this exact file.
+- R3 adds one editable display-only object, 2 original materials, one native geometry graph. Rounded six-ring skirt reads 720 actual boundary-sample copies from the existing core, 120 contacts reach sole z=.244 at each of 7 tested phases. Display skin subdivides a read-only copy, visual microrelief and fixed seed snow-grains are coupled to existing S values; no extra physical input, output, true snow collision or predicted volume.
+- 4.5.3 full source rebuild from empty scene includes R2 and R3 steps; native physics and display evidence match on fresh reopen.
+- Real 180-frame, 6 second silent H.264, 1280x720/30fps; keyframes are selected directly from exact-source GPU sequence. Historical R1 and R2 receipts are labeled in prior-r1-evidence and prior-r2-evidence, never used as current R3 proof.
+- No client acceptance, platform approval, payment, or external publishing is claimed; this package is an internally reviewed candidate.

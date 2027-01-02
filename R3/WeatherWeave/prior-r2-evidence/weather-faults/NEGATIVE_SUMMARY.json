@@ -1,0 +1,83 @@
+{
+  "blend": "WeatherWeave-R2.blend",
+  "sha256_before": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "sha256_after": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "validator_sha256": "cb6cb9d54e03607524a35d96a736f98062f3beb69fc02121498d89f61a429d77",
+  "results": {
+    "phase-corrupt": {
+      "expected_group": "editable-seeds-independent-attributes",
+      "actual": "FAIL",
+      "reason": "seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005",
+      "exit": 1,
+      "caught": true,
+      "log": "phase-corrupt.log",
+      "json": "phase-corrupt.json"
+    },
+    "flow-muted": {
+      "expected_group": "native-GN-graph-controller-animation",
+      "actual": "FAIL",
+      "reason": "missing active native GN 01 · Native analytic flow",
+      "exit": 1,
+      "caught": true,
+      "log": "flow-muted.log",
+      "json": "flow-muted.json"
+    },
+    "glyph-muted": {
+      "expected_group": "native-GN-graph-controller-animation",
+      "actual": "FAIL",
+      "reason": "missing active native GN 02 · Editable weather glyphs",
+      "exit": 1,
+      "caught": true,
+      "log": "glyph-muted.log",
+      "json": "glyph-muted.json"
+    },
+    "snow-key-step": {
+      "expected_group": "native-GN-graph-controller-animation",
+      "actual": "FAIL",
+      "reason": "Snow Mix interpolation must be linear",
+      "exit": 1,
+      "caught": true,
+      "log": "snow-key-step.log",
+      "json": "snow-key-step.json"
+    },
+    "wrong-driver-link": {
+      "expected_group": "native-GN-graph-controller-animation",
+      "actual": "FAIL",
+      "reason": "incorrect Forecast Dial dependency for Wind Drift",
+      "exit": 1,
+      "caught": true,
+      "log": "wrong-driver-link.log",
+      "json": "wrong-driver-link.json"
+    },
+    "wrong-rain-shape": {
+      "expected_group": "realized-glyph-geometry-and-materials",
+      "actual": "FAIL",
+      "reason": "f1 seed0 rainfall long-axis ratio 4.9384 differs from 40.818",
+      "exit": 1,
+      "caught": true,
+      "log": "wrong-rain-shape.log",
+      "json": "wrong-rain-shape.json"
+    },
+    "out-of-range-wind": {
+      "expected_group": "native-GN-graph-controller-animation",
+      "actual": "FAIL",
+      "reason": "Wind Drift outside published range",
+      "exit": 1,
+      "caught": true,
+      "log": "out-of-range-wind.log",
+      "json": "out-of-range-wind.json"
+    },
+    "unpacked-image": {
+      "expected_group": "resources-scene-editable-inputs",
+      "actual": "FAIL",
+      "reason": "unpacked image negative_missing_texture",
+      "exit": 1,
+      "caught": true,
+      "log": "unpacked-image.log",
+      "json": "unpacked-image.json"
+    }
+  },
+  "caught": 8,
+  "total": 8,
+  "source_unchanged": true
+}

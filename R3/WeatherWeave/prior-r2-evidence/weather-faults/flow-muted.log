@@ -1,0 +1,25 @@
+PASS safe-native-reopen
+PASS editable-seeds-independent-attributes
+FAIL native-GN-graph-controller-animation : missing active native GN 01 · Native analytic flow
+FAIL 181-frame-full-density-analytic-flow : Editable stratified field seeds: expected POINT BOOLEAN attribute wx_snow
+FAIL derived-task-wind-minus08-density-half : f61 count: actual 192 expected 96
+FAIL wind-density-boundary-replay : Editable stratified field seeds: expected POINT BOOLEAN attribute wx_snow
+FAIL realized-glyph-geometry-and-materials : Editable stratified field seeds: expected POINT BOOLEAN attribute wx_snow
+PASS resources-scene-editable-inputs
+PASS immutable-source
+SUMMARY {'passed': 4, 'total': 9}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "WeatherWeave-R2.blend"
+Traceback (most recent call last):
+  File "validate_weather.py", line 466, in <module>
+    main()
+  File "validate_weather.py", line 463, in main
+    need(output["summary"]["passed"]==output["summary"]["total"],"independent validation failed")
+  File "validate_weather.py", line 30, in need
+    if not ok: raise ValidationError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValidationError: independent validation failed
+
+Error: script failed, file: 'validate_weather.py', exiting.
+
+Blender quit

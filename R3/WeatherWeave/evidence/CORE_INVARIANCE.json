@@ -1,0 +1,9 @@
+{
+  "baseline_sha256": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "candidate_sha256": "9ed959491fc23c9248607956d112e6333eaaff082b42cc747b193d1d72b49e3a",
+  "original_invariant_digest": "eccf1ecceafc6e3ed09ce50cd6d72d1e9d17590c910fea333cf25aed0688cb9b",
+  "original_all_invariants_equal": true,
+  "only_new_node_group": [
+    "R3 / Display-only live snow finish"
+  ]
+}

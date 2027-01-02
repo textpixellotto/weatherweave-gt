@@ -1,0 +1,13 @@
+PASS safe-native-reopen
+PASS editable-catchment-ribbon-source
+PASS native-repeat-zone-and-sampler-graph
+PASS 181-frame-all-samples-water-balance-and-ribbon-geometry
+PASS wind-density-boundary-cases
+PASS nonsequential-frame-replay-no-history-leak
+PASS last-tick-custom-snow-only
+PASS immutable-source
+SUMMARY {'passed': 8, 'total': 8}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "<isolated-workspace>/WeatherWeave-R2.blend"
+
+Blender quit

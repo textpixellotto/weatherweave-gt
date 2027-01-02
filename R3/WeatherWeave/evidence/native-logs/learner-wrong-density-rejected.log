@@ -1,0 +1,26 @@
+FIXED INPUT LAYOUT PASS efb285b022ede3be4614691a597e0cd63c4618207e541852154b01ffe7a612c8
+PASS safe-background-reopen
+FAIL saved-answer-controls-and-original-animation : persisted learner controls: [-0.8, 0.05] != [-0.8, 0.5]; err=0.45
+FAIL saved-derived-frame-61-actual-points : saved learner evaluated controls: [-0.8, 0.05, 0.5] != [-0.8, 0.5, 0.5]; err=0.45
+FAIL saved-realized-glyph-geometry : learner full glyph output must be 1728 vertices/1824 polygons
+FAIL saved-ground-derivation : saved learner actual ground controls: actual [-0.8, 0.05, 0.5] expected [-0.8, 0.5, 0.5]; error 0.45
+PASS immutable-saved-learner
+SUMMARY {'passed': 2, 'total': 6}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "<isolated-workspace>/proof-native453/learner-wrong-density.blend"
+Traceback (most recent call last):
+  File "<isolated-workspace>/r2/WeatherWeave/checks/grade_learner.py", line 23, in <module>
+    runpy.run_path(str(Path(__file__).resolve().with_name('verify_learner.py')),run_name='__main__')
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "<isolated-workspace>/r2/WeatherWeave/checks/verify_learner.py", line 92, in <module>
+    wx.need(report["summary"]["passed"]==report["summary"]["total"],"saved learner answer rejected")
+  File "<isolated-workspace>/r2/WeatherWeave/checks/validate_weather.py", line 30, in need
+    if not ok: raise ValidationError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+validate_weather.ValidationError: saved learner answer rejected
+
+Error: script failed, file: 'checks/grade_learner.py', exiting.
+
+Blender quit

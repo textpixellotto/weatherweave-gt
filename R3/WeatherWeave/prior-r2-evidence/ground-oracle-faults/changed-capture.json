@@ -1,0 +1,80 @@
+{
+  "audit": "independent discrete teaching ground QA; not meteorological or hydrological simulation validation",
+  "blend": "WeatherWeave-R2.blend",
+  "sha256_before": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "negative_control": "changed-capture",
+  "groups": [
+    {
+      "group": "safe-native-reopen",
+      "status": "PASS",
+      "actual": {
+        "version": "4.5.3 LTS",
+        "autoexec_disabled": true
+      }
+    },
+    {
+      "group": "editable-catchment-ribbon-source",
+      "status": "FAIL",
+      "reason": "catchment source 0 teaching inputs: actual [-1.0, 0.009999999776482582, 0.10999999940395355] expected [-1, 0.74, 0.11]; error 0.73"
+    },
+    {
+      "group": "native-repeat-zone-and-sampler-graph",
+      "status": "PASS",
+      "actual": {
+        "node_stages": [
+          {
+            "name": "03 • Accumulation, melt and runoff",
+            "group": "WX / 03 • Surface water balance replay",
+            "nodes": 64,
+            "links": 89
+          },
+          {
+            "name": "04 • Sample drainage and ripple",
+            "group": "WX / 04 • Read outflow at three spillways",
+            "nodes": 24,
+            "links": 25
+          }
+        ],
+        "controllers": [
+          "Wind Drift",
+          "Density",
+          "Snow Mix"
+        ],
+        "native_repeat_zone": true,
+        "native_ribbon_sample_index": true
+      }
+    },
+    {
+      "group": "181-frame-all-samples-water-balance-and-ribbon-geometry",
+      "status": "FAIL",
+      "reason": "frame 1 basin 0 sample 0 state: actual [0.0, 0.0001372913975501433, 1.6968599084066227e-05, 1.6968599084066227e-05, 0.00015425999299623072] expected [0.0, 0.0101595636, 0.0012556763999999998, 0.0012556763999999998, 0.011415239999999998]; error 0.01126098"
+    },
+    {
+      "group": "wind-density-boundary-cases",
+      "status": "FAIL",
+      "reason": "frame 1 basin 0 sample 0 state: actual [0.0, 0.00023068799055181444, 2.8511998607427813e-05, 2.8511998607427813e-05, 0.00025919999461621046] expected [0.0, 0.017070911999999997, 0.002109888, 0.002109888, 0.019180799999999998]; error 0.0189216"
+    },
+    {
+      "group": "nonsequential-frame-replay-no-history-leak",
+      "status": "FAIL",
+      "reason": "frame 181 basin 0 sample 0 state: actual [0.0, 0.001248102867975831, 0.02667299471795559, 0.00015425990568473935, 0.027921058237552643] expected [0.38843349000000005, 0.1485777701042333, 1.529147179895766, 0.018363544619624337, 2.0661584399999997]; error 2.03823738"
+    },
+    {
+      "group": "last-tick-custom-snow-only",
+      "status": "FAIL",
+      "reason": "frame 61 basin 0 sample 0 state: actual [0.0, 0.0012470823712646961, 0.00816277600824833, 0.00015413376968353987, 0.009409859776496887] expected [0.0, 0.09228411242708162, 0.6040455275729182, 0.011405901535931436, 0.6963296399999999]; error 0.68691978"
+    },
+    {
+      "group": "immutable-source",
+      "status": "PASS",
+      "actual": {
+        "sha256": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7"
+      }
+    }
+  ],
+  "sha256_after": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "summary": {
+    "passed": 3,
+    "total": 8
+  }
+}

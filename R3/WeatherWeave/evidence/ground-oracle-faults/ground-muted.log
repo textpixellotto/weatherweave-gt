@@ -1,0 +1,25 @@
+PASS safe-native-reopen
+PASS editable-catchment-ribbon-source
+FAIL native-repeat-zone-and-sampler-graph native GN stage is missing or disabled: 03 • Accumulation, melt and runoff
+FAIL 181-frame-all-samples-water-balance-and-ribbon-geometry missing POINT FLOAT wx_snowpack
+FAIL wind-density-boundary-cases missing POINT FLOAT wx_snowpack
+FAIL nonsequential-frame-replay-no-history-leak missing POINT FLOAT wx_snowpack
+FAIL last-tick-custom-snow-only missing POINT FLOAT wx_snowpack
+PASS immutable-source
+SUMMARY {'passed': 3, 'total': 8}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "WeatherWeave-R3-native453.blend"
+Traceback (most recent call last):
+  File "validate_ground.py", line 273, in <module>
+    if __name__=="__main__": main()
+                             ^^^^^^
+  File "validate_ground.py", line 272, in main
+    need(report["summary"]["passed"]==report["summary"]["total"],"independent ground validation failed")
+  File "validate_ground.py", line 25, in need
+    if not ok: raise Fail(msg)
+               ^^^^^^^^^^^^^^^
+Fail: independent ground validation failed
+
+Error: script failed, file: 'validate_ground.py', exiting.
+
+Blender quit

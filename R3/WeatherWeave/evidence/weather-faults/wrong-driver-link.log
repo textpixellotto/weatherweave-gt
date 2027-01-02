@@ -1,0 +1,25 @@
+PASS safe-native-reopen
+PASS editable-seeds-independent-attributes
+FAIL native-GN-graph-controller-animation : incorrect Forecast Dial dependency for Wind Drift
+FAIL 181-frame-full-density-analytic-flow : f1 seed0 evaluated XYZ: [-3.650599718093872, -2.2555861473083496, 4.1999735832214355] != [-3.6515112559000653, -2.2555861473083496, 4.1999739583333335]; err=0.000911537806
+FAIL derived-task-wind-minus08-density-half : f61 seed0 evaluated XYZ: [-3.3035898208618164, -2.330576181411743, 2.2749738693237305] != [-4.21832946466964, -2.3305761076515665, 2.2749739583333337]; err=0.914739644
+FAIL wind-density-boundary-replay : f1 seed0 evaluated XYZ: [-3.650599718093872, -2.2555861473083496, 4.1999735832214355] != [-3.658412297566732, -2.2555861473083496, 4.1999739583333335]; err=0.00781257947
+FAIL realized-glyph-geometry-and-materials : f1 seed0 centre: [0.0009115378061932411, 0.0, -3.751118979877788e-07] != [0, 0, 0]; err=0.000911537806
+PASS resources-scene-editable-inputs
+PASS immutable-source
+SUMMARY {'passed': 4, 'total': 9}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "WeatherWeave-R3-native453.blend"
+Traceback (most recent call last):
+  File "validate_weather.py", line 466, in <module>
+    main()
+  File "validate_weather.py", line 463, in main
+    need(output["summary"]["passed"]==output["summary"]["total"],"independent validation failed")
+  File "validate_weather.py", line 30, in need
+    if not ok: raise ValidationError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValidationError: independent validation failed
+
+Error: script failed, file: 'validate_weather.py', exiting.
+
+Blender quit

@@ -1,0 +1,67 @@
+{
+  "blend_sha256": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "verified_unchanged_pixels": 4,
+  "keyframes": [
+    {
+      "frame": 1,
+      "PNG": "keyframes/frame-0001.png",
+      "width": 1280,
+      "height": 720,
+      "file_sha256": "2ea0380b878f64bfc3fe2a7ec0420c7ba58110019ad1654b578c144d29711f59",
+      "before_rgba_sha256": "25973ff5ee1f2daffcf7965faf7d0a9ec10ca17e8cca1d0987edce76cc6cd694",
+      "after_rgba_sha256": "25973ff5ee1f2daffcf7965faf7d0a9ec10ca17e8cca1d0987edce76cc6cd694",
+      "compressed_IDAT_sha256": "cf2ce60d6aa49196634d1fca04ac1019f64d83e29092b1a2db999428637b7cdd",
+      "metadata_chunks_removed": [
+        "eXIf",
+        "oFFs",
+        "tEXt"
+      ]
+    },
+    {
+      "frame": 61,
+      "PNG": "keyframes/frame-0061.png",
+      "width": 1280,
+      "height": 720,
+      "file_sha256": "0a6cd02d29cd8fe390d0b65a8016e44987ae3aadaa99ff15199be7da1f1599df",
+      "before_rgba_sha256": "1a414b10125fd85921a000c805ca90873c68cf352269a256382507398c298ff2",
+      "after_rgba_sha256": "1a414b10125fd85921a000c805ca90873c68cf352269a256382507398c298ff2",
+      "compressed_IDAT_sha256": "5026f250df44a7784487890b219fbaf97ba9503df796ac14614afa051a44f0d3",
+      "metadata_chunks_removed": [
+        "eXIf",
+        "oFFs",
+        "tEXt"
+      ]
+    },
+    {
+      "frame": 91,
+      "PNG": "keyframes/frame-0091.png",
+      "width": 1280,
+      "height": 720,
+      "file_sha256": "14e8d5298f7d54f85eabfddd85e1616c0189d2aa8bd08f59c0c121937861bc4a",
+      "before_rgba_sha256": "740340d0537eda343b49508ddadc9f3598ded350042032b855e2095670127173",
+      "after_rgba_sha256": "740340d0537eda343b49508ddadc9f3598ded350042032b855e2095670127173",
+      "compressed_IDAT_sha256": "16da4d57748b9f3a4bf38f675e23756a5d7ff5b2f427aa2b6dfa5e3ea8f70c7e",
+      "metadata_chunks_removed": [
+        "eXIf",
+        "oFFs",
+        "tEXt"
+      ]
+    },
+    {
+      "frame": 151,
+      "PNG": "keyframes/frame-0151.png",
+      "width": 1280,
+      "height": 720,
+      "file_sha256": "65b838562374883cbfbdc89d807da4f23aa862c593c650d1bca100ced29c8219",
+      "before_rgba_sha256": "dda653c5c65424f8a6a5a7c1c5d763fc0070ca379cac2df17074d6a24eae13aa",
+      "after_rgba_sha256": "dda653c5c65424f8a6a5a7c1c5d763fc0070ca379cac2df17074d6a24eae13aa",
+      "compressed_IDAT_sha256": "35b17d5b7ba2e638c8ef5e4c0feec06a50f7d4362d91c3f235a6e23338222de0",
+      "metadata_chunks_removed": [
+        "eXIf",
+        "oFFs",
+        "tEXt"
+      ]
+    }
+  ],
+  "scope": "Only metadata stripped. Compressed IDAT remained byte-identical; decoded pre/post RGBA checked separately."
+}

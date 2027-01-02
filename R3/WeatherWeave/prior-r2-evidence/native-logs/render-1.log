@@ -1,0 +1,369 @@
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "<isolated-workspace>/WeatherWeave-R2.blend"
+Fra:1 Mem:61.79M (Peak 61.79M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Precipitation Field
+Fra:1 Mem:62.15M (Peak 62.15M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bedrock plinth
+Fra:1 Mem:62.18M (Peak 62.18M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brass reveal
+Fra:1 Mem:62.20M (Peak 62.20M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Drainage bed
+Fra:1 Mem:62.23M (Peak 62.23M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 00-00
+Fra:1 Mem:62.26M (Peak 62.26M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 00-01
+Fra:1 Mem:62.28M (Peak 62.28M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 00-02
+Fra:1 Mem:62.31M (Peak 62.31M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 00-03
+Fra:1 Mem:62.33M (Peak 62.33M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Title
+Fra:1 Mem:62.65M (Peak 62.65M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 00-04
+Fra:1 Mem:62.71M (Peak 62.71M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 01-00
+Fra:1 Mem:62.78M (Peak 62.78M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 01-01
+Fra:1 Mem:62.87M (Peak 62.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 01-02
+Fra:1 Mem:62.85M (Peak 62.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Number
+Fra:1 Mem:62.97M (Peak 62.97M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 01-03
+Fra:1 Mem:63.26M (Peak 63.26M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 01-04
+Fra:1 Mem:63.29M (Peak 63.29M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 02-00
+Fra:1 Mem:63.54M (Peak 63.54M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 02-01
+Fra:1 Mem:63.59M (Peak 63.59M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 02-02
+Fra:1 Mem:63.72M (Peak 63.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 02-03
+Fra:1 Mem:63.74M (Peak 63.74M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 02-04
+Fra:1 Mem:63.74M (Peak 63.74M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 03-00
+Fra:1 Mem:63.77M (Peak 63.77M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 03-01
+Fra:1 Mem:63.79M (Peak 63.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 03-02
+Fra:1 Mem:63.91M (Peak 63.91M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 03-03
+Fra:1 Mem:63.93M (Peak 63.93M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 03-04
+Fra:1 Mem:63.95M (Peak 63.95M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 04-00
+Fra:1 Mem:63.98M (Peak 63.98M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 04-01
+Fra:1 Mem:64.04M (Peak 64.04M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 04-02
+Fra:1 Mem:64.16M (Peak 64.16M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 04-03
+Fra:1 Mem:64.18M (Peak 64.18M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 04-04
+Fra:1 Mem:64.20M (Peak 64.20M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 05-00
+Fra:1 Mem:64.13M (Peak 64.20M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 05-01
+Fra:1 Mem:64.16M (Peak 64.20M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 05-02
+Fra:1 Mem:64.18M (Peak 64.20M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 05-03
+Fra:1 Mem:64.21M (Peak 64.21M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 05-04
+Fra:1 Mem:64.23M (Peak 64.23M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 06-00
+Fra:1 Mem:64.26M (Peak 64.26M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail downpipe editable curve
+Fra:1 Mem:64.27M (Peak 64.27M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 06-01
+Fra:1 Mem:64.30M (Peak 64.30M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail runoff terminal bend
+Fra:1 Mem:64.30M (Peak 64.30M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 06-02
+Fra:1 Mem:64.32M (Peak 64.32M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 06-03
+Fra:1 Mem:64.35M (Peak 64.35M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 06-04
+Fra:1 Mem:64.37M (Peak 64.37M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 07-00
+Fra:1 Mem:64.39M (Peak 64.39M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 07-01
+Fra:1 Mem:64.44M (Peak 64.44M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail shelter plaque text
+Fra:1 Mem:64.48M (Peak 64.48M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 07-02
+Fra:1 Mem:64.51M (Peak 64.51M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 07-03
+Fra:1 Mem:64.72M (Peak 64.72M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 07-04
+Fra:1 Mem:64.75M (Peak 64.75M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 08-00
+Fra:1 Mem:64.84M (Peak 64.84M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 08-01
+Fra:1 Mem:64.87M (Peak 64.87M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 08-02
+Fra:1 Mem:64.96M (Peak 64.96M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 08-03
+Fra:1 Mem:64.97M (Peak 64.97M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Permeable tile 08-04
+Fra:1 Mem:65.04M (Peak 65.04M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front channel
+Fra:1 Mem:65.07M (Peak 65.07M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 00
+Fra:1 Mem:65.11M (Peak 65.11M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 01
+Fra:1 Mem:65.18M (Peak 65.18M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 02
+Fra:1 Mem:65.16M (Peak 65.18M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 03
+Fra:1 Mem:65.18M (Peak 65.18M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend title
+Fra:1 Mem:65.25M (Peak 65.25M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 04
+Fra:1 Mem:65.42M (Peak 65.42M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 05
+Fra:1 Mem:65.49M (Peak 65.49M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 06
+Fra:1 Mem:65.51M (Peak 65.51M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 07
+Fra:1 Mem:65.68M (Peak 65.68M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 08
+Fra:1 Mem:65.71M (Peak 65.71M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 09
+Fra:1 Mem:65.72M (Peak 65.72M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 10
+Fra:1 Mem:65.79M (Peak 65.79M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 11
+Fra:1 Mem:65.81M (Peak 65.81M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 12
+Fra:1 Mem:65.86M (Peak 65.86M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 13
+Fra:1 Mem:65.93M (Peak 65.93M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 14
+Fra:1 Mem:65.91M (Peak 65.93M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail rain outline pictogram
+Fra:1 Mem:65.92M (Peak 65.93M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 15
+Fra:1 Mem:65.92M (Peak 65.93M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal spoke 0.00
+Fra:1 Mem:65.96M (Peak 65.96M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal spoke 1.05
+Fra:1 Mem:65.95M (Peak 65.96M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal spoke 2.09
+Fra:1 Mem:65.97M (Peak 65.97M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 0 -1
+Fra:1 Mem:65.98M (Peak 65.98M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 0 1
+Fra:1 Mem:65.97M (Peak 65.98M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 1 -1
+Fra:1 Mem:65.97M (Peak 65.98M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 16
+Fra:1 Mem:66.00M (Peak 66.00M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 1 1
+Fra:1 Mem:66.00M (Peak 66.00M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 2 -1
+Fra:1 Mem:66.02M (Peak 66.02M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 2 1
+Fra:1 Mem:66.02M (Peak 66.02M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 3 -1
+Fra:1 Mem:66.01M (Peak 66.02M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 17
+Fra:1 Mem:66.03M (Peak 66.03M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 3 1
+Fra:1 Mem:66.04M (Peak 66.04M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 4 -1
+Fra:1 Mem:66.06M (Peak 66.06M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 4 1
+Fra:1 Mem:66.05M (Peak 66.06M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 5 -1
+Fra:1 Mem:66.05M (Peak 66.06M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 18
+Fra:1 Mem:66.05M (Peak 66.06M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow crystal barb 5 1
+Fra:1 Mem:66.09M (Peak 66.09M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail liquid legend
+Fra:1 Mem:66.23M (Peak 66.23M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail frozen legend
+Fra:1 Mem:66.31M (Peak 66.31M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 19
+Fra:1 Mem:66.36M (Peak 66.36M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 20
+Fra:1 Mem:66.42M (Peak 66.42M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 21
+Fra:1 Mem:66.47M (Peak 66.47M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 22
+Fra:1 Mem:66.52M (Peak 66.52M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 23
+Fra:1 Mem:66.54M (Peak 66.54M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 24
+Fra:1 Mem:66.57M (Peak 66.57M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 25
+Fra:1 Mem:66.62M (Peak 66.62M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 26
+Fra:1 Mem:66.62M (Peak 66.62M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 27
+Fra:1 Mem:66.62M (Peak 66.62M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail mix tick 0
+Fra:1 Mem:66.72M (Peak 66.72M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 28
+Fra:1 Mem:66.75M (Peak 66.75M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail mix tick 0.5
+Fra:1 Mem:66.83M (Peak 66.83M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 29
+Fra:1 Mem:66.85M (Peak 66.85M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 30
+Fra:1 Mem:66.92M (Peak 66.92M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 31
+Fra:1 Mem:66.97M (Peak 66.97M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 32
+Fra:1 Mem:67.01M (Peak 67.01M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Slot grate 33
+Fra:1 Mem:67.03M (Peak 67.03M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelter column
+Fra:1 Mem:67.09M (Peak 67.09M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelter column.001
+Fra:1 Mem:67.09M (Peak 67.09M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail mix tick 1
+Fra:1 Mem:67.10M (Peak 67.10M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail illustrative mix units
+Fra:1 Mem:67.10M (Peak 67.10M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelter column.002
+Fra:1 Mem:67.16M (Peak 67.16M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelter column.003
+Fra:1 Mem:67.27M (Peak 67.27M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelter hip roof
+Fra:1 Mem:67.32M (Peak 67.32M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Roof snow gauge
+Fra:1 Mem:67.43M (Peak 67.43M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Louvre fin 00
+Fra:1 Mem:67.45M (Peak 67.45M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Louvre fin 01
+Fra:1 Mem:67.50M (Peak 67.50M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Louvre fin 02
+Fra:1 Mem:67.53M (Peak 67.53M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Louvre fin 03
+Fra:1 Mem:67.59M (Peak 67.59M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Louvre fin 04
+Fra:1 Mem:67.60M (Peak 67.60M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail instrument ID
+Fra:1 Mem:67.61M (Peak 67.61M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Louvre fin 05
+Fra:1 Mem:67.74M (Peak 67.74M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Archive bench
+Fra:1 Mem:67.77M (Peak 67.77M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bench foot
+Fra:1 Mem:67.83M (Peak 67.83M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail collector tag 0
+Fra:1 Mem:67.83M (Peak 67.83M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bench foot.001
+Fra:1 Mem:67.92M (Peak 67.92M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Instrument case
+Fra:1 Mem:68.00M (Peak 68.00M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Amber station window
+Fra:1 Mem:68.04M (Peak 68.04M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Case vent 00
+Fra:1 Mem:68.09M (Peak 68.09M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Case vent 01
+Fra:1 Mem:68.10M (Peak 68.10M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail collector tag 1
+Fra:1 Mem:68.13M (Peak 68.13M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Case vent 02
+Fra:1 Mem:68.22M (Peak 68.22M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Case vent 03
+Fra:1 Mem:68.35M (Peak 68.35M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wind pole
+Fra:1 Mem:68.36M (Peak 68.36M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Vane arm
+Fra:1 Mem:68.37M (Peak 68.37M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tail pennant
+Fra:1 Mem:68.42M (Peak 68.42M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector rim 0
+Fra:1 Mem:68.43M (Peak 68.43M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector water 0
+Fra:1 Mem:68.48M (Peak 68.48M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector concentric ring 0.1
+Fra:1 Mem:68.49M (Peak 68.49M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector concentric ring 0.2
+Fra:1 Mem:68.50M (Peak 68.50M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail collector tag 2
+Fra:1 Mem:68.57M (Peak 68.57M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector concentric ring 0.3
+Fra:1 Mem:68.70M (Peak 68.70M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector rim 1
+Fra:1 Mem:68.71M (Peak 68.71M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector water 1
+Fra:1 Mem:68.72M (Peak 68.72M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector concentric ring 1.1
+Fra:1 Mem:68.84M (Peak 68.84M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector concentric ring 1.2
+Fra:1 Mem:68.91M (Peak 68.91M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector concentric ring 1.3
+Fra:1 Mem:68.98M (Peak 68.98M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector rim 2
+Fra:1 Mem:68.99M (Peak 68.99M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector water 2
+Fra:1 Mem:69.00M (Peak 69.00M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector concentric ring 2.1
+Fra:1 Mem:69.06M (Peak 69.06M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector concentric ring 2.2
+Fra:1 Mem:69.08M (Peak 69.08M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail painted floor text DRAIN
+Fra:1 Mem:69.18M (Peak 69.18M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Collector concentric ring 2.3
+Fra:1 Mem:69.30M (Peak 69.30M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Weather station front plaque
+Fra:1 Mem:69.34M (Peak 69.34M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Station number plaque
+Fra:1 Mem:69.39M (Peak 69.39M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail painted floor text FIELD
+Fra:1 Mem:69.38M (Peak 69.39M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauge band 00
+Fra:1 Mem:69.50M (Peak 69.50M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauge band 01
+Fra:1 Mem:69.52M (Peak 69.52M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauge band 02
+Fra:1 Mem:69.57M (Peak 69.57M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail painted floor text READOUT
+Fra:1 Mem:69.60M (Peak 69.60M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauge band 03
+Fra:1 Mem:69.66M (Peak 69.66M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauge band 04
+Fra:1 Mem:69.79M (Peak 69.79M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauge band 05
+Fra:1 Mem:69.87M (Peak 69.87M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauge band 06
+Fra:1 Mem:69.94M (Peak 69.94M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauge band 07
+Fra:1 Mem:69.95M (Peak 69.95M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sunset softbox
+Fra:1 Mem:69.95M (Peak 69.95M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Arctic rim
+Fra:1 Mem:69.95M (Peak 69.95M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frontal fill
+Fra:1 Mem:69.95M (Peak 69.95M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 1 • aluminum sole
+Fra:1 Mem:69.97M (Peak 69.97M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 1 • edge guard
+Fra:1 Mem:70.02M (Peak 70.02M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 1 • edge guard.001
+Fra:1 Mem:70.04M (Peak 70.04M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 1 • back dam
+Fra:1 Mem:70.05M (Peak 70.05M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 1 • spillway cheek
+Fra:1 Mem:70.06M (Peak 70.06M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 1 • spillway cheek.001
+Fra:1 Mem:70.10M (Peak 70.10M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 1 • spillway floor
+Fra:1 Mem:70.11M (Peak 70.11M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 1 • drain rail
+Fra:1 Mem:70.12M (Peak 70.12M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 1 • drain rail.001
+Fra:1 Mem:70.18M (Peak 70.18M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 2 • aluminum sole
+Fra:1 Mem:70.19M (Peak 70.19M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 2 • edge guard
+Fra:1 Mem:70.17M (Peak 70.19M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 2 • edge guard.001
+Fra:1 Mem:70.18M (Peak 70.19M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 2 • back dam
+Fra:1 Mem:70.20M (Peak 70.20M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 2 • spillway cheek
+Fra:1 Mem:70.21M (Peak 70.21M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 2 • spillway cheek.001
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 2 • spillway floor
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 2 • drain rail
+Fra:1 Mem:70.26M (Peak 70.26M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 2 • drain rail.001
+Fra:1 Mem:70.27M (Peak 70.27M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 3 • aluminum sole
+Fra:1 Mem:70.28M (Peak 70.28M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 3 • edge guard
+Fra:1 Mem:70.30M (Peak 70.30M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 3 • edge guard.001
+Fra:1 Mem:70.31M (Peak 70.31M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 3 • back dam
+Fra:1 Mem:70.33M (Peak 70.33M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 3 • spillway cheek
+Fra:1 Mem:70.34M (Peak 70.34M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 3 • spillway cheek.001
+Fra:1 Mem:70.36M (Peak 70.36M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 3 • spillway floor
+Fra:1 Mem:70.37M (Peak 70.37M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 3 • drain rail
+Fra:1 Mem:70.39M (Peak 70.39M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Basin 3 • drain rail.001
+Fra:1 Mem:70.40M (Peak 70.40M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Catchment State
+Fra:1 Mem:70.45M (Peak 70.45M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Instrument conduit
+Fra:1 Mem:70.46M (Peak 70.46M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | WX Runoff Ribbons
+Fra:1 Mem:70.49M (Peak 70.49M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Base label 01 / WEATHER
+Fra:1 Mem:70.54M (Peak 70.54M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail roof gutter lower trough
+Fra:1 Mem:70.63M (Peak 70.63M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail roof gutter lip 0.553
+Fra:1 Mem:70.67M (Peak 70.67M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail roof gutter lip 0.767
+Fra:1 Mem:70.68M (Peak 70.68M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Base label 02 / TRANSITION
+Fra:1 Mem:70.70M (Peak 70.70M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail gutter shallow liner
+Fra:1 Mem:70.83M (Peak 70.83M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail gutter end cap -4.29
+Fra:1 Mem:70.88M (Peak 70.88M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail gutter end cap -1.74
+Fra:1 Mem:70.96M (Peak 70.96M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail downpipe bracket 0.52
+Fra:1 Mem:70.97M (Peak 70.97M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail downpipe bracket 1.17
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail downpipe bracket 1.79
+Fra:1 Mem:71.09M (Peak 71.09M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail runoff side race
+Fra:1 Mem:71.08M (Peak 71.09M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail runoff visible shallow blue
+Fra:1 Mem:71.11M (Peak 71.11M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Base label 03 / RUNOFF
+Fra:1 Mem:71.20M (Peak 71.20M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail overflow transverse bridge -2.3
+Fra:1 Mem:71.25M (Peak 71.25M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail overflow transverse bridge -1.78
+Fra:1 Mem:71.36M (Peak 71.36M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail overflow transverse bridge -1.26
+Fra:1 Mem:71.37M (Peak 71.37M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail overflow transverse bridge -0.74
+Fra:1 Mem:71.39M (Peak 71.39M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail overflow transverse bridge -0.22
+Fra:1 Mem:71.45M (Peak 71.45M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail overflow transverse bridge 0.16
+Fra:1 Mem:71.49M (Peak 71.49M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Studio cyclorama ground
+Fra:1 Mem:71.48M (Peak 71.49M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail runoff arrow -0.28
+Fra:1 Mem:71.48M (Peak 71.49M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Plinth corner fastener 4.45 2.94
+Fra:1 Mem:71.49M (Peak 71.49M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail runoff arrow -1.1
+Fra:1 Mem:71.49M (Peak 71.49M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail runoff arrow -1.92
+Fra:1 Mem:71.49M (Peak 71.49M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow-depth gauge spine
+Fra:1 Mem:71.53M (Peak 71.53M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow-depth ruler face
+Fra:1 Mem:71.56M (Peak 71.56M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Plinth corner fastener 4.45 -2.94
+Fra:1 Mem:71.58M (Peak 71.58M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow-depth noncalibrated tick 0
+Fra:1 Mem:71.60M (Peak 71.60M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Plinth corner fastener -4.45 2.94
+Fra:1 Mem:71.62M (Peak 71.62M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow-depth noncalibrated tick 1
+Fra:1 Mem:71.66M (Peak 71.66M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow-depth noncalibrated tick 2
+Fra:1 Mem:71.67M (Peak 71.67M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Plinth corner fastener -4.45 -2.94
+Fra:1 Mem:71.67M (Peak 71.67M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow-depth noncalibrated tick 3
+Fra:1 Mem:71.73M (Peak 71.73M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow-depth noncalibrated tick 4
+Fra:1 Mem:71.74M (Peak 71.74M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Side service rib 1.7
+Fra:1 Mem:71.78M (Peak 71.78M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Side service rib 1.2
+Fra:1 Mem:71.78M (Peak 71.78M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow-depth noncalibrated tick 5
+Fra:1 Mem:71.82M (Peak 71.82M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Side service rib 0.8
+Fra:1 Mem:71.83M (Peak 71.83M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow-depth noncalibrated tick 6
+Fra:1 Mem:71.85M (Peak 71.85M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Side service rib 0.42
+Fra:1 Mem:71.88M (Peak 71.88M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow-depth ruler orange cap
+Fra:1 Mem:71.91M (Peak 71.91M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Screen signal 3.80
+Fra:1 Mem:71.92M (Peak 71.92M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail snow ruler mount
+Fra:1 Mem:71.97M (Peak 71.97M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Screen signal 3.64
+Fra:1 Mem:71.97M (Peak 71.97M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail shelter instruction plaque
+Fra:1 Mem:71.99M (Peak 71.99M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend foot -0.8899999999999999
+Fra:1 Mem:71.99M (Peak 71.99M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Screen signal 3.48
+Fra:1 Mem:72.04M (Peak 72.04M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend pole -0.8899999999999999
+Fra:1 Mem:72.08M (Peak 72.08M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend foot 1.39
+Fra:1 Mem:72.10M (Peak 72.10M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Screen signal 3.32
+Fra:1 Mem:72.10M (Peak 72.10M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend pole 1.39
+Fra:1 Mem:72.13M (Peak 72.13M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Screen bezel 1.65
+Fra:1 Mem:72.16M (Peak 72.16M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend backplate
+Fra:1 Mem:72.18M (Peak 72.18M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Screen bezel 1.12
+Fra:1 Mem:72.20M (Peak 72.20M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend screw -0.9299999999999999 0.69
+Fra:1 Mem:72.22M (Peak 72.22M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Screen side frame 3.92
+Fra:1 Mem:72.25M (Peak 72.25M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend screw -0.9299999999999999 0.69 slot
+Fra:1 Mem:72.28M (Peak 72.28M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Screen side frame 3.22
+Fra:1 Mem:72.29M (Peak 72.29M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend screw -0.9299999999999999 1.5899999999999999
+Fra:1 Mem:72.31M (Peak 72.31M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Shelter side fascia -1.673
+Fra:1 Mem:72.33M (Peak 72.33M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend screw -0.9299999999999999 1.5899999999999999 slot
+Fra:1 Mem:72.35M (Peak 72.35M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend screw 1.43 0.69
+Fra:1 Mem:72.37M (Peak 72.37M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Shelter side fascia -4.327
+Fra:1 Mem:72.40M (Peak 72.40M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend screw 1.43 0.69 slot
+Fra:1 Mem:72.42M (Peak 72.42M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Shelter fascia rear
+Fra:1 Mem:72.44M (Peak 72.44M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend screw 1.43 1.5899999999999999
+Fra:1 Mem:72.48M (Peak 72.48M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Shelter fascia front
+Fra:1 Mem:72.49M (Peak 72.49M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend screw 1.43 1.5899999999999999 slot
+Fra:1 Mem:72.51M (Peak 72.51M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Roof soffit beam 4
+Fra:1 Mem:72.54M (Peak 72.54M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail instrument top screw 3.25
+Fra:1 Mem:72.55M (Peak 72.55M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Roof soffit beam 3
+Fra:1 Mem:72.59M (Peak 72.59M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail instrument top screw 3.25 slot
+Fra:1 Mem:72.60M (Peak 72.60M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Roof soffit beam 2
+Fra:1 Mem:72.64M (Peak 72.64M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail instrument top screw 3.89
+Fra:1 Mem:72.66M (Peak 72.66M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Roof soffit beam 1
+Fra:1 Mem:72.68M (Peak 72.68M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail instrument top screw 3.89 slot
+Fra:1 Mem:72.71M (Peak 72.71M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail collector tag base 0
+Fra:1 Mem:72.71M (Peak 72.71M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Roof soffit beam 0
+Fra:1 Mem:72.74M (Peak 72.74M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail collector tag base 1
+Fra:1 Mem:72.76M (Peak 72.76M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail collector tag base 2
+Fra:1 Mem:72.76M (Peak 72.76M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 3 0.09 0.09
+Fra:1 Mem:72.81M (Peak 72.81M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail measurement post base
+Fra:1 Mem:72.80M (Peak 72.81M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 3 0.09 -0.09
+Fra:1 Mem:72.85M (Peak 72.85M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 3 -0.09 0.09
+Fra:1 Mem:72.87M (Peak 72.87M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail painted floor plate DRAIN
+Fra:1 Mem:72.90M (Peak 72.90M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 3 -0.09 -0.09
+Fra:1 Mem:72.92M (Peak 72.92M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail painted floor plate FIELD
+Fra:1 Mem:72.92M (Peak 72.92M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Column collar 3
+Fra:1 Mem:72.98M (Peak 72.98M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Column boot 3
+Fra:1 Mem:72.99M (Peak 72.99M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail painted floor plate READOUT
+Fra:1 Mem:73.01M (Peak 73.01M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 2 0.09 0.09
+Fra:1 Mem:73.05M (Peak 73.05M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend enamel
+Fra:1 Mem:73.05M (Peak 73.05M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 2 0.09 -0.09
+Fra:1 Mem:73.08M (Peak 73.08M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail legend header strip
+Fra:1 Mem:73.08M (Peak 73.08M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 2 -0.09 0.09
+Fra:1 Mem:73.14M (Peak 73.14M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail weather mix track
+Fra:1 Mem:73.15M (Peak 73.15M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 2 -0.09 -0.09
+Fra:1 Mem:73.17M (Peak 73.17M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail weather mix gradient rain half
+Fra:1 Mem:73.19M (Peak 73.19M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail weather mix gradient snow half
+Fra:1 Mem:73.19M (Peak 73.19M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Column collar 2
+Fra:1 Mem:73.25M (Peak 73.25M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Column boot 2
+Fra:1 Mem:73.26M (Peak 73.26M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail native Forecast pointer
+Fra:1 Mem:73.28M (Peak 73.28M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 1 0.09 0.09
+Fra:1 Mem:73.31M (Peak 73.31M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail instrument service bezel
+Fra:1 Mem:73.34M (Peak 73.34M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 1 0.09 -0.09
+Fra:1 Mem:73.37M (Peak 73.37M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 1 -0.09 0.09
+Fra:1 Mem:73.38M (Peak 73.38M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail status lamp 0
+Fra:1 Mem:73.42M (Peak 73.42M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 1 -0.09 -0.09
+Fra:1 Mem:73.43M (Peak 73.43M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail status lamp 1
+Fra:1 Mem:73.44M (Peak 73.44M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Column collar 1
+Fra:1 Mem:73.51M (Peak 73.51M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail status lamp 2
+Fra:1 Mem:73.52M (Peak 73.52M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Column boot 1
+Fra:1 Mem:73.56M (Peak 73.56M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Detail neutral panel wash
+Fra:1 Mem:73.56M (Peak 73.56M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Column boot 0
+Fra:1 Mem:73.57M (Peak 73.57M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 0 0.09 0.09
+Fra:1 Mem:73.59M (Peak 73.59M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Column collar 0
+Fra:1 Mem:73.63M (Peak 73.63M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 0 -0.09 -0.09
+Fra:1 Mem:73.63M (Peak 73.63M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 0 0.09 -0.09
+Fra:1 Mem:73.65M (Peak 73.65M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | R2 / Foot fixing 0 -0.09 0.09
+Fra:1 Mem:73.67M (Peak 73.67M) | Time:00:00.29 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:46.99M (Peak 73.67M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:46.99M (Peak 73.67M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:46.99M (Peak 73.67M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:46.99M (Peak 73.67M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:47.15M (Peak 73.67M) | Time:00:00.30 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:47.15M (Peak 73.67M) | Time:00:00.30 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:47.15M (Peak 73.67M) | Time:00:00.30 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:47.15M (Peak 73.67M) | Time:00:00.30 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:47.15M (Peak 73.67M) | Time:00:00.30 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:47.15M (Peak 73.67M) | Time:00:00.30 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:47.23M (Peak 73.67M) | Time:00:00.30 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:47.23M (Peak 73.67M) | Time:00:00.30 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:47.23M (Peak 73.67M) | Time:00:00.30 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:47.23M (Peak 73.67M) | Time:00:00.30 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:47.23M (Peak 73.67M) | Time:00:00.30 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:48.84M (Peak 73.67M) | Time:00:00.30 | Mem:0.17M, Peak:0.17M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:48.80M (Peak 73.67M) | Time:00:00.30 | Mem:1.73M, Peak:1.73M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:48.81M (Peak 73.67M) | Time:00:00.30 | Mem:1.73M, Peak:1.73M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:48.81M (Peak 73.67M) | Time:00:00.31 | Mem:5.46M, Peak:5.46M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:48.81M (Peak 73.67M) | Time:00:00.35 | Mem:9.91M, Peak:13.63M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:48.81M (Peak 73.67M) | Time:00:00.35 | Mem:9.91M, Peak:13.63M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:53.79M (Peak 73.67M) | Time:00:00.38 | Mem:9.91M, Peak:13.63M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:53.79M (Peak 73.67M) | Time:00:00.38 | Mem:14.88M, Peak:14.88M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:53.79M (Peak 73.67M) | Time:00:00.38 | Mem:14.89M, Peak:14.89M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:53.79M (Peak 73.67M) | Time:00:00.38 | Mem:14.89M, Peak:14.89M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:53.79M (Peak 73.67M) | Time:00:00.38 | Mem:14.89M, Peak:14.89M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:53.79M (Peak 73.67M) | Time:00:00.38 | Mem:14.89M, Peak:14.89M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:53.79M (Peak 73.67M) | Time:00:00.38 | Mem:14.97M, Peak:14.97M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:53.79M (Peak 73.67M) | Time:00:00.38 | Mem:14.97M, Peak:14.97M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:55.49M (Peak 73.67M) | Time:00:00.42 | Mem:16.67M, Peak:16.67M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:55.49M (Peak 73.67M) | Time:00:00.42 | Mem:16.67M, Peak:16.67M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:55.49M (Peak 73.67M) | Time:00:00.42 | Mem:16.59M, Peak:16.67M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:55.49M (Peak 73.67M) | Time:00:00.42 | Mem:16.67M, Peak:16.67M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:55.49M (Peak 73.67M) | Time:00:00.42 | Mem:16.67M, Peak:16.67M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:55.50M (Peak 73.67M) | Time:00:00.42 | Mem:16.67M, Peak:16.67M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:55.50M (Peak 73.67M) | Time:00:00.42 | Mem:16.67M, Peak:16.67M | Scene, ViewLayer | Sample 0/16
+Fra:1 Mem:122.32M (Peak 122.32M) | Time:00:03.11 | Remaining:00:40.26 | Mem:83.47M, Peak:83.47M | Scene, ViewLayer | Sample 1/16
+Fra:1 Mem:150.45M (Peak 192.64M) | Time:00:48.02 | Mem:83.47M, Peak:83.47M | Scene, ViewLayer | Sample 16/16
+Fra:1 Mem:150.45M (Peak 192.64M) | Time:00:48.02 | Mem:83.47M, Peak:83.47M | Scene, ViewLayer | Finished
+Saved: '<isolated-workspace>/frames/frame-0001.png'
+Time: 00:48.30 (Saving: 00:00.25)
+
+RENDERED 1 1 1280 720 100
+
+Blender quit

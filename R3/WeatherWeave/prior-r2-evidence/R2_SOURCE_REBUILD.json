@@ -1,0 +1,25 @@
+{
+  "version": "4.5.3 LTS",
+  "native_fresh_reopen": true,
+  "sequence": [
+    "build_weather.py -> WeatherWeave.blend base",
+    "compose_scene.py -> WeatherWeave-C1.blend",
+    "polish_station.py -> WeatherWeave-R2.blend",
+    "fresh native reopen; verify_finish_scope.py, count_persisted_scene.py, validate_weather.py, validate_ground.py"
+  ],
+  "candidate_sha256": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "rebuilt_sha256": "cdf518984824dbae5f228c47c5ddd68da4c7e4502711037a024e91b79cd173be",
+  "scope_digest_equal": true,
+  "scope_digest": "eccf1ecceafc6e3ed09ce50cd6d72d1e9d17590c910fea333cf25aed0688cb9b",
+  "weather": {
+    "passed": 9,
+    "total": 9
+  },
+  "ground_all_points": {
+    "passed": 8,
+    "total": 8
+  },
+  "persisted_objects": 323,
+  "persisted_materials": 34,
+  "notes": "Source rebuild of current R2 was actually executed. Byte identity of Blender file not claimed. Validation result is native behavior; prior delivery evidence under prior-r1-evidence is historical."
+}

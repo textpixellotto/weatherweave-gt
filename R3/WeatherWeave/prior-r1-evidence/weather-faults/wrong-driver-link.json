@@ -1,0 +1,93 @@
+{
+  "audit": "Independent analytic native Blender weather prototype; not official/customer acceptance",
+  "blend": "WeatherWeave.blend",
+  "sha256_before": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "negative_control": "wrong-driver-link",
+  "groups": [
+    {
+      "group": "safe-native-reopen",
+      "status": "PASS",
+      "actual": {
+        "version": "4.5.3 LTS",
+        "autoexec_disabled": true,
+        "frames": [
+          1,
+          181
+        ],
+        "fps": 30
+      }
+    },
+    {
+      "group": "editable-seeds-independent-attributes",
+      "status": "PASS",
+      "actual": {
+        "editable_seed_count": 192,
+        "xy_bounds": [
+          [
+            -3.865467071533203,
+            3.854851484298706
+          ],
+          [
+            -2.3719141483306885,
+            2.3584980964660645
+          ]
+        ],
+        "declared_phase_split_order_formula_match": true
+      }
+    },
+    {
+      "group": "native-GN-graph-controller-animation",
+      "status": "FAIL",
+      "reason": "incorrect Forecast Dial dependency for Wind Drift"
+    },
+    {
+      "group": "181-frame-full-density-analytic-flow",
+      "status": "FAIL",
+      "reason": "f1 seed0 evaluated XYZ: [-3.650599718093872, -2.2555861473083496, 4.1999735832214355] != [-3.6515112559000653, -2.2555861473083496, 4.1999739583333335]; err=0.000911537806"
+    },
+    {
+      "group": "derived-task-wind-minus08-density-half",
+      "status": "FAIL",
+      "reason": "f61 seed0 evaluated XYZ: [-3.3035898208618164, -2.330576181411743, 2.2749738693237305] != [-4.21832946466964, -2.3305761076515665, 2.2749739583333337]; err=0.914739644"
+    },
+    {
+      "group": "wind-density-boundary-replay",
+      "status": "FAIL",
+      "reason": "f1 seed0 evaluated XYZ: [-3.650599718093872, -2.2555861473083496, 4.1999735832214355] != [-3.658412297566732, -2.2555861473083496, 4.1999739583333335]; err=0.00781257947"
+    },
+    {
+      "group": "realized-glyph-geometry-and-materials",
+      "status": "FAIL",
+      "reason": "f1 seed0 centre: [0.0009115378061932411, 0.0, -3.751118979877788e-07] != [0, 0, 0]; err=0.000911537806"
+    },
+    {
+      "group": "resources-scene-editable-inputs",
+      "status": "PASS",
+      "actual": {
+        "linked_libraries": 0,
+        "external_input_paths": 0,
+        "packed_images": [],
+        "system_or_non_input_exemptions": [],
+        "camera": "Field station / camera",
+        "lights": [
+          "Sunset softbox",
+          "Arctic rim",
+          "Frontal fill",
+          "Detail neutral panel wash"
+        ]
+      }
+    },
+    {
+      "group": "immutable-source",
+      "status": "PASS",
+      "actual": {
+        "sha256": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239"
+      }
+    }
+  ],
+  "sha256_after": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "summary": {
+    "passed": 4,
+    "total": 9
+  }
+}

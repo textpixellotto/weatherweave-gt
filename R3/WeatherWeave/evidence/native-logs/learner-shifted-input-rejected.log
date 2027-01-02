@@ -1,0 +1,10 @@
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "<isolated-workspace>/proof-native453/learner-shifted.blend"
+Traceback (most recent call last):
+  File "<isolated-workspace>/r2/WeatherWeave/checks/grade_learner.py", line 21, in <module>
+    raise RuntimeError('Fixed input layout changed: '+str(detail))
+RuntimeError: Fixed input layout changed: {'original_layout_sha256': 'efb285b022ede3be4614691a597e0cd63c4618207e541852154b01ffe7a612c8', 'observed_layout_sha256': '9c5c33d7f5b2453898ce35790200d3767239a8c169ba956a61be65c29fe55fa8', 'original_object_transform': True}
+
+Error: script failed, file: 'checks/grade_learner.py', exiting.
+
+Blender quit

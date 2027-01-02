@@ -1,0 +1,9 @@
+phase-corrupt: editable-seeds-independent-attributes expected FAIL -> FAIL exit=1 caught=True
+flow-muted: native-GN-graph-controller-animation expected FAIL -> FAIL exit=1 caught=True
+glyph-muted: native-GN-graph-controller-animation expected FAIL -> FAIL exit=1 caught=True
+snow-key-step: native-GN-graph-controller-animation expected FAIL -> FAIL exit=1 caught=True
+wrong-driver-link: native-GN-graph-controller-animation expected FAIL -> FAIL exit=1 caught=True
+wrong-rain-shape: realized-glyph-geometry-and-materials expected FAIL -> FAIL exit=1 caught=True
+out-of-range-wind: native-GN-graph-controller-animation expected FAIL -> FAIL exit=1 caught=True
+unpacked-image: resources-scene-editable-inputs expected FAIL -> FAIL exit=1 caught=True
+SUMMARY 8 / 8 source unchanged True

@@ -1,0 +1,25 @@
+PASS safe-native-reopen
+PASS editable-catchment-ribbon-source
+FAIL native-repeat-zone-and-sampler-graph native GN stage is missing or disabled: 04 • Sample drainage and ripple
+FAIL 181-frame-all-samples-water-balance-and-ribbon-geometry frame 1 basin0 runoff ribbon point: actual [-1.8949999809265137, -0.6499999761581421, 0.24799999594688416] expected [-1.786353722584, -0.65, 0.24783417425896287]; error 0.108646258
+FAIL wind-density-boundary-cases frame 1 basin0 runoff ribbon point: actual [-1.8949999809265137, -0.6499999761581421, 0.24799999594688416] expected [-1.79067603328, -0.65, 0.24772136631611033]; error 0.104323948
+FAIL nonsequential-frame-replay-no-history-leak frame 181 basin0 runoff ribbon point: actual [-1.8949999809265137, -0.6499999761581421, 0.24799999594688416] expected [-1.8729195357752992, -0.65, 0.25499088001477077]; error 0.0220804452
+FAIL last-tick-custom-snow-only frame 61 basin0 runoff ribbon point: actual [-1.8949999809265137, -0.6499999761581421, 0.24799999594688416] expected [-1.8377138617718132, -0.65, 0.24371205304411267]; error 0.0572861192
+PASS immutable-source
+SUMMARY {'passed': 3, 'total': 8}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "WeatherWeave-R3-native453.blend"
+Traceback (most recent call last):
+  File "validate_ground.py", line 273, in <module>
+    if __name__=="__main__": main()
+                             ^^^^^^
+  File "validate_ground.py", line 272, in main
+    need(report["summary"]["passed"]==report["summary"]["total"],"independent ground validation failed")
+  File "validate_ground.py", line 25, in need
+    if not ok: raise Fail(msg)
+               ^^^^^^^^^^^^^^^
+Fail: independent ground validation failed
+
+Error: script failed, file: 'validate_ground.py', exiting.
+
+Blender quit

@@ -1,0 +1,142 @@
+{
+  "audit": "Independent analytic native Blender weather prototype; not official/customer acceptance",
+  "blend": "WeatherWeave-R2.blend",
+  "sha256_before": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "negative_control": "phase-corrupt",
+  "groups": [
+    {
+      "group": "safe-native-reopen",
+      "status": "PASS",
+      "actual": {
+        "version": "4.5.3 LTS",
+        "autoexec_disabled": true,
+        "frames": [
+          1,
+          181
+        ],
+        "fps": 30
+      }
+    },
+    {
+      "group": "editable-seeds-independent-attributes",
+      "status": "FAIL",
+      "reason": "seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005"
+    },
+    {
+      "group": "native-GN-graph-controller-animation",
+      "status": "PASS",
+      "actual": {
+        "editable_controls": [
+          "Wind Drift",
+          "Snow Mix",
+          "Density"
+        ],
+        "native_Snow_Mix_keys": [
+          [
+            1,
+            0.0
+          ],
+          [
+            31,
+            0.0
+          ],
+          [
+            91,
+            1.0
+          ],
+          [
+            121,
+            1.0
+          ],
+          [
+            181,
+            0.0
+          ]
+        ],
+        "drivers": [
+          {
+            "parameter": "Wind Drift",
+            "socket": "Socket_1",
+            "data_path": "modifiers[\"01 · Native analytic flow\"][\"Socket_1\"]",
+            "type": "SCRIPTED"
+          },
+          {
+            "parameter": "Snow Mix",
+            "socket": "Socket_2",
+            "data_path": "modifiers[\"01 · Native analytic flow\"][\"Socket_2\"]",
+            "type": "SCRIPTED"
+          },
+          {
+            "parameter": "Density",
+            "socket": "Socket_3",
+            "data_path": "modifiers[\"01 · Native analytic flow\"][\"Socket_3\"]",
+            "type": "SCRIPTED"
+          }
+        ],
+        "GN_stages": [
+          {
+            "name": "01 · Native analytic flow",
+            "group": "WX / 01 · Lagrangian precipitation field",
+            "nodes": 34,
+            "links": 42
+          },
+          {
+            "name": "02 · Editable weather glyphs",
+            "group": "WX / 02 · Crystal + rain glyphs",
+            "nodes": 17,
+            "links": 20
+          }
+        ]
+      }
+    },
+    {
+      "group": "181-frame-full-density-analytic-flow",
+      "status": "FAIL",
+      "reason": "seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005"
+    },
+    {
+      "group": "derived-task-wind-minus08-density-half",
+      "status": "FAIL",
+      "reason": "seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005"
+    },
+    {
+      "group": "wind-density-boundary-replay",
+      "status": "FAIL",
+      "reason": "seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005"
+    },
+    {
+      "group": "realized-glyph-geometry-and-materials",
+      "status": "FAIL",
+      "reason": "seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005"
+    },
+    {
+      "group": "resources-scene-editable-inputs",
+      "status": "PASS",
+      "actual": {
+        "linked_libraries": 0,
+        "external_input_paths": 0,
+        "packed_images": [],
+        "system_or_non_input_exemptions": [],
+        "camera": "Field station / camera",
+        "lights": [
+          "Sunset softbox",
+          "Arctic rim",
+          "Frontal fill",
+          "Detail neutral panel wash"
+        ]
+      }
+    },
+    {
+      "group": "immutable-source",
+      "status": "PASS",
+      "actual": {
+        "sha256": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7"
+      }
+    }
+  ],
+  "sha256_after": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "summary": {
+    "passed": 4,
+    "total": 9
+  }
+}

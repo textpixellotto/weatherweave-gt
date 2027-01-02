@@ -1,0 +1,23 @@
+{
+  "blender_version": "4.5.3 LTS",
+  "candidate_sha256": "9ed959491fc23c9248607956d112e6333eaaff082b42cc747b193d1d72b49e3a",
+  "rebuilt_sha256": "c31635fde3455548a710b8bdff741bb31240a21482757fde07115c0593b4f228",
+  "build_sequence": [
+    "build_weather.py",
+    "compose_scene.py",
+    "polish_station.py",
+    "polish_snow_r3.py"
+  ],
+  "whole_core_and_display_graph_equal": true,
+  "display_7_phase_receipt_equal": true,
+  "scope_digest": "5f99f30c4e01b34d8094af24a9a7416ef9797d287190a40dcc4d585e8ffc643c",
+  "weather": {
+    "passed": 9,
+    "total": 9
+  },
+  "ground": {
+    "passed": 8,
+    "total": 8
+  },
+  "notes": "Rebuilt from empty scene then fresh-reopened; exact behavioral identity, not identical native bytes."
+}

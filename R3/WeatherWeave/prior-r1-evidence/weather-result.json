@@ -1,0 +1,3099 @@
+{
+  "audit": "Independent analytic native Blender weather prototype; not official/customer acceptance",
+  "blend": "WeatherWeave.blend",
+  "sha256_before": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "negative_control": "none",
+  "groups": [
+    {
+      "group": "safe-native-reopen",
+      "status": "PASS",
+      "actual": {
+        "version": "4.5.3 LTS",
+        "autoexec_disabled": true,
+        "frames": [
+          1,
+          181
+        ],
+        "fps": 30
+      }
+    },
+    {
+      "group": "editable-seeds-independent-attributes",
+      "status": "PASS",
+      "actual": {
+        "editable_seed_count": 192,
+        "xy_bounds": [
+          [
+            -3.865467071533203,
+            3.854851484298706
+          ],
+          [
+            -2.3719141483306885,
+            2.3584980964660645
+          ]
+        ],
+        "declared_phase_split_order_formula_match": true
+      }
+    },
+    {
+      "group": "native-GN-graph-controller-animation",
+      "status": "PASS",
+      "actual": {
+        "editable_controls": [
+          "Wind Drift",
+          "Snow Mix",
+          "Density"
+        ],
+        "native_Snow_Mix_keys": [
+          [
+            1,
+            0.0
+          ],
+          [
+            31,
+            0.0
+          ],
+          [
+            91,
+            1.0
+          ],
+          [
+            121,
+            1.0
+          ],
+          [
+            181,
+            0.0
+          ]
+        ],
+        "drivers": [
+          {
+            "parameter": "Wind Drift",
+            "socket": "Socket_1",
+            "data_path": "modifiers[\"01 · Native analytic flow\"][\"Socket_1\"]",
+            "type": "SCRIPTED"
+          },
+          {
+            "parameter": "Snow Mix",
+            "socket": "Socket_2",
+            "data_path": "modifiers[\"01 · Native analytic flow\"][\"Socket_2\"]",
+            "type": "SCRIPTED"
+          },
+          {
+            "parameter": "Density",
+            "socket": "Socket_3",
+            "data_path": "modifiers[\"01 · Native analytic flow\"][\"Socket_3\"]",
+            "type": "SCRIPTED"
+          }
+        ],
+        "GN_stages": [
+          {
+            "name": "01 · Native analytic flow",
+            "group": "WX / 01 · Lagrangian precipitation field",
+            "nodes": 34,
+            "links": 42
+          },
+          {
+            "name": "02 · Editable weather glyphs",
+            "group": "WX / 02 · Crystal + rain glyphs",
+            "nodes": 17,
+            "links": 20
+          }
+        ]
+      }
+    },
+    {
+      "group": "181-frame-full-density-analytic-flow",
+      "status": "PASS",
+      "actual": {
+        "frames_checked": 181,
+        "sampled_particles": 34752,
+        "wind": 0.65,
+        "density": 1.0,
+        "max_coordinate_error": 1.0299682626779827e-06,
+        "per_frame": [
+          {
+            "frame": 1,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.069010417495633e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.6515111923217773,
+              -2.2555861473083496,
+              4.1999735832214355
+            ]
+          },
+          {
+            "frame": 2,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 3.8146972647368216e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.6406779289245605,
+              -2.2555861473083496,
+              4.135807037353516
+            ]
+          },
+          {
+            "frame": 3,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.6298446655273438,
+              -2.2555861473083496,
+              4.071640491485596
+            ]
+          },
+          {
+            "frame": 4,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 3.9418538477775655e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.619011163711548,
+              -2.2555861473083496,
+              4.007473945617676
+            ]
+          },
+          {
+            "frame": 5,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 5.276997887548873e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.608177900314331,
+              -2.2555861473083496,
+              3.9433069229125977
+            ]
+          },
+          {
+            "frame": 6,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.069010417495633e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.5973446369171143,
+              -2.2555861473083496,
+              3.8791403770446777
+            ]
+          },
+          {
+            "frame": 7,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 3.8146972647368216e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.5865113735198975,
+              -2.2555861473083496,
+              3.814973831176758
+            ]
+          },
+          {
+            "frame": 8,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.3869018551134786e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.5756778717041016,
+              -2.2555861473083496,
+              3.750807285308838
+            ]
+          },
+          {
+            "frame": 9,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 5.531311035866793e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.5648446083068848,
+              -2.2555861473083496,
+              3.686640739440918
+            ]
+          },
+          {
+            "frame": 10,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 5.276997887548873e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.554011344909668,
+              -2.2555861473083496,
+              3.62247371673584
+            ]
+          },
+          {
+            "frame": 11,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.069010417495633e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.543177843093872,
+              -2.2555861473083496,
+              3.55830717086792
+            ]
+          },
+          {
+            "frame": 12,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.5323445796966553,
+              -2.2555861473083496,
+              3.494140625
+            ]
+          },
+          {
+            "frame": 13,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.5215113162994385,
+              -2.2555861473083496,
+              3.42997407913208
+            ]
+          },
+          {
+            "frame": 14,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 3.9418538388957813e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.5106778144836426,
+              -2.2555861473083496,
+              3.365807056427002
+            ]
+          },
+          {
+            "frame": 15,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 3.6875406861369697e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.499844551086426,
+              -2.2555861473083496,
+              3.301640510559082
+            ]
+          },
+          {
+            "frame": 16,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.489011287689209,
+              -2.2555861473083496,
+              3.237473964691162
+            ]
+          },
+          {
+            "frame": 17,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.478178024291992,
+              -2.2555861473083496,
+              3.173307418823242
+            ]
+          },
+          {
+            "frame": 18,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.4673445224761963,
+              -2.2555861473083496,
+              3.109140396118164
+            ]
+          },
+          {
+            "frame": 19,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 3.9418538477775655e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.4565112590789795,
+              -2.2555861473083496,
+              3.044973850250244
+            ]
+          },
+          {
+            "frame": 20,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.4456779956817627,
+              -2.2555861473083496,
+              2.980807304382324
+            ]
+          },
+          {
+            "frame": 21,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.069010417495633e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.434844493865967,
+              -2.2555861473083496,
+              2.9166407585144043
+            ]
+          },
+          {
+            "frame": 22,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 3.8146972602959295e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.42401123046875,
+              -2.2555861473083496,
+              2.852473735809326
+            ]
+          },
+          {
+            "frame": 23,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.413177967071533,
+              -2.2555861473083496,
+              2.7883071899414062
+            ]
+          },
+          {
+            "frame": 24,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 3.9418538388957813e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.4023447036743164,
+              -2.2555861473083496,
+              2.7241406440734863
+            ]
+          },
+          {
+            "frame": 25,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 5.276997887548873e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.3915112018585205,
+              -2.2555861473083496,
+              2.6599740982055664
+            ]
+          },
+          {
+            "frame": 26,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.069010417495633e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.3806779384613037,
+              -2.2555861473083496,
+              2.5958075523376465
+            ]
+          },
+          {
+            "frame": 27,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.369844675064087,
+              -2.2555861473083496,
+              2.5316405296325684
+            ]
+          },
+          {
+            "frame": 28,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.359011173248291,
+              -2.2555861473083496,
+              2.4674739837646484
+            ]
+          },
+          {
+            "frame": 29,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 3.9418538388957813e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.348177909851074,
+              -2.2555861473083496,
+              2.4033074378967285
+            ]
+          },
+          {
+            "frame": 30,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.3373446464538574,
+              -2.2555861473083496,
+              2.3391406536102295
+            ]
+          },
+          {
+            "frame": 31,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.3265113830566406,
+              -2.2555861473083496,
+              2.2749738693237305
+            ]
+          },
+          {
+            "frame": 32,
+            "particles": 192,
+            "rain": 189,
+            "snow": 3,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.28106951713562,
+              -2.2607362270355225,
+              3.2053909301757812
+            ]
+          },
+          {
+            "frame": 33,
+            "particles": 192,
+            "rain": 186,
+            "snow": 6,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.274155855178833,
+              -2.2646450996398926,
+              3.173307418823242
+            ]
+          },
+          {
+            "frame": 34,
+            "particles": 192,
+            "rain": 182,
+            "snow": 10,
+            "max_error": 3.9418538388957813e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2676095962524414,
+              -2.268529176712036,
+              3.141223907470703
+            ]
+          },
+          {
+            "frame": 35,
+            "particles": 192,
+            "rain": 179,
+            "snow": 13,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.261427879333496,
+              -2.2723777294158936,
+              3.109140396118164
+            ]
+          },
+          {
+            "frame": 36,
+            "particles": 192,
+            "rain": 176,
+            "snow": 16,
+            "max_error": 4.5140584381542226e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2556066513061523,
+              -2.2761802673339844,
+              3.077057361602783
+            ]
+          },
+          {
+            "frame": 37,
+            "particles": 192,
+            "rain": 173,
+            "snow": 19,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2501413822174072,
+              -2.279926300048828,
+              3.044973850250244
+            ]
+          },
+          {
+            "frame": 38,
+            "particles": 192,
+            "rain": 170,
+            "snow": 22,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.245025873184204,
+              -2.2836058139801025,
+              3.012890338897705
+            ]
+          },
+          {
+            "frame": 39,
+            "particles": 192,
+            "rain": 166,
+            "snow": 26,
+            "max_error": 3.9418538477775655e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2402539253234863,
+              -2.287208318710327,
+              2.980807304382324
+            ]
+          },
+          {
+            "frame": 40,
+            "particles": 192,
+            "rain": 163,
+            "snow": 29,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2358171939849854,
+              -2.290724277496338,
+              2.948723793029785
+            ]
+          },
+          {
+            "frame": 41,
+            "particles": 192,
+            "rain": 160,
+            "snow": 32,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2317075729370117,
+              -2.2941439151763916,
+              2.9166407585144043
+            ]
+          },
+          {
+            "frame": 42,
+            "particles": 192,
+            "rain": 157,
+            "snow": 35,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2279152870178223,
+              -2.297457695007324,
+              2.8845572471618652
+            ]
+          },
+          {
+            "frame": 43,
+            "particles": 192,
+            "rain": 154,
+            "snow": 38,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2244298458099365,
+              -2.300656795501709,
+              2.852473735809326
+            ]
+          },
+          {
+            "frame": 44,
+            "particles": 192,
+            "rain": 150,
+            "snow": 42,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.221240282058716,
+              -2.303732395172119,
+              2.8203907012939453
+            ]
+          },
+          {
+            "frame": 45,
+            "particles": 192,
+            "rain": 147,
+            "snow": 45,
+            "max_error": 5.912780762784564e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.218334436416626,
+              -2.306676149368286,
+              2.7883071899414062
+            ]
+          },
+          {
+            "frame": 46,
+            "particles": 192,
+            "rain": 144,
+            "snow": 48,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2156994342803955,
+              -2.3094797134399414,
+              2.7562241554260254
+            ]
+          },
+          {
+            "frame": 47,
+            "particles": 192,
+            "rain": 141,
+            "snow": 51,
+            "max_error": 4.768371586472142e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2133216857910156,
+              -2.312135696411133,
+              2.7241406440734863
+            ]
+          },
+          {
+            "frame": 48,
+            "particles": 192,
+            "rain": 138,
+            "snow": 54,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2111871242523193,
+              -2.314636468887329,
+              2.6920571327209473
+            ]
+          },
+          {
+            "frame": 49,
+            "particles": 192,
+            "rain": 134,
+            "snow": 58,
+            "max_error": 4.3233235658135527e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2092807292938232,
+              -2.3169755935668945,
+              2.6599740982055664
+            ]
+          },
+          {
+            "frame": 50,
+            "particles": 192,
+            "rain": 131,
+            "snow": 61,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2075870037078857,
+              -2.3191463947296143,
+              2.6278905868530273
+            ]
+          },
+          {
+            "frame": 51,
+            "particles": 192,
+            "rain": 128,
+            "snow": 64,
+            "max_error": 4.5140584381542226e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.206089496612549,
+              -2.3211429119110107,
+              2.5958075523376465
+            ]
+          },
+          {
+            "frame": 52,
+            "particles": 192,
+            "rain": 125,
+            "snow": 67,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2047717571258545,
+              -2.3229598999023438,
+              2.563723564147949
+            ]
+          },
+          {
+            "frame": 53,
+            "particles": 192,
+            "rain": 122,
+            "snow": 70,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2036166191101074,
+              -2.324592113494873,
+              2.5316405296325684
+            ]
+          },
+          {
+            "frame": 54,
+            "particles": 192,
+            "rain": 118,
+            "snow": 74,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.202606439590454,
+              -2.3260350227355957,
+              2.4995570182800293
+            ]
+          },
+          {
+            "frame": 55,
+            "particles": 192,
+            "rain": 115,
+            "snow": 77,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.201723098754883,
+              -2.327285051345825,
+              2.4674739837646484
+            ]
+          },
+          {
+            "frame": 56,
+            "particles": 192,
+            "rain": 112,
+            "snow": 80,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.200948476791382,
+              -2.328338384628296,
+              2.4353904724121094
+            ]
+          },
+          {
+            "frame": 57,
+            "particles": 192,
+            "rain": 109,
+            "snow": 83,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.200263738632202,
+              -2.329192638397217,
+              2.4033074378967285
+            ]
+          },
+          {
+            "frame": 58,
+            "particles": 192,
+            "rain": 106,
+            "snow": 86,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1996500492095947,
+              -2.3298447132110596,
+              2.3712239265441895
+            ]
+          },
+          {
+            "frame": 59,
+            "particles": 192,
+            "rain": 102,
+            "snow": 90,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1990880966186523,
+              -2.330293655395508,
+              2.3391406536102295
+            ]
+          },
+          {
+            "frame": 60,
+            "particles": 192,
+            "rain": 99,
+            "snow": 93,
+            "max_error": 5.276997887548873e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.198558807373047,
+              -2.3305375576019287,
+              2.3070573806762695
+            ]
+          },
+          {
+            "frame": 61,
+            "particles": 192,
+            "rain": 96,
+            "snow": 96,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.19804310798645,
+              -2.330576181411743,
+              2.2749738693237305
+            ]
+          },
+          {
+            "frame": 62,
+            "particles": 192,
+            "rain": 93,
+            "snow": 99,
+            "max_error": 4.291534425604482e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.197521209716797,
+              -2.330409049987793,
+              2.2428905963897705
+            ]
+          },
+          {
+            "frame": 63,
+            "particles": 192,
+            "rain": 90,
+            "snow": 102,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1969738006591797,
+              -2.3300371170043945,
+              2.2108073234558105
+            ]
+          },
+          {
+            "frame": 64,
+            "particles": 192,
+            "rain": 86,
+            "snow": 106,
+            "max_error": 5.753835039534749e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1963818073272705,
+              -2.329460859298706,
+              2.1787238121032715
+            ]
+          },
+          {
+            "frame": 65,
+            "particles": 192,
+            "rain": 83,
+            "snow": 109,
+            "max_error": 5.912780762784564e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.195725679397583,
+              -2.3286821842193604,
+              2.1466403007507324
+            ]
+          },
+          {
+            "frame": 66,
+            "particles": 192,
+            "rain": 80,
+            "snow": 112,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1949870586395264,
+              -2.3277032375335693,
+              2.1145572662353516
+            ]
+          },
+          {
+            "frame": 67,
+            "particles": 192,
+            "rain": 77,
+            "snow": 115,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1941466331481934,
+              -2.326526641845703,
+              2.0824737548828125
+            ]
+          },
+          {
+            "frame": 68,
+            "particles": 192,
+            "rain": 74,
+            "snow": 118,
+            "max_error": 7.375081381155724e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1931862831115723,
+              -2.32515549659729,
+              2.0503904819488525
+            ]
+          },
+          {
+            "frame": 69,
+            "particles": 192,
+            "rain": 70,
+            "snow": 122,
+            "max_error": 6.23067220040241e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1920876502990723,
+              -2.323593854904175,
+              2.0183072090148926
+            ]
+          },
+          {
+            "frame": 70,
+            "particles": 192,
+            "rain": 67,
+            "snow": 125,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1908328533172607,
+              -2.321845531463623,
+              1.9862239360809326
+            ]
+          },
+          {
+            "frame": 71,
+            "particles": 192,
+            "rain": 64,
+            "snow": 128,
+            "max_error": 7.692972827655353e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1894047260284424,
+              -2.319915771484375,
+              1.954140543937683
+            ]
+          },
+          {
+            "frame": 72,
+            "particles": 192,
+            "rain": 61,
+            "snow": 131,
+            "max_error": 5.404154448385157e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.18778657913208,
+              -2.317809581756592,
+              1.9220572710037231
+            ]
+          },
+          {
+            "frame": 73,
+            "particles": 192,
+            "rain": 58,
+            "snow": 134,
+            "max_error": 6.421407063861295e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1859614849090576,
+              -2.315532922744751,
+              1.889973759651184
+            ]
+          },
+          {
+            "frame": 74,
+            "particles": 192,
+            "rain": 54,
+            "snow": 138,
+            "max_error": 5.912780762784564e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1839141845703125,
+              -2.313091993331909,
+              1.8578904867172241
+            ]
+          },
+          {
+            "frame": 75,
+            "particles": 192,
+            "rain": 51,
+            "snow": 141,
+            "max_error": 4.3233235658135527e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1816296577453613,
+              -2.3104934692382812,
+              1.8258072137832642
+            ]
+          },
+          {
+            "frame": 76,
+            "particles": 192,
+            "rain": 48,
+            "snow": 144,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1790926456451416,
+              -2.307744264602661,
+              1.7937238216400146
+            ]
+          },
+          {
+            "frame": 77,
+            "particles": 192,
+            "rain": 45,
+            "snow": 147,
+            "max_error": 5.404154466148725e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1762900352478027,
+              -2.304852247238159,
+              1.7616405487060547
+            ]
+          },
+          {
+            "frame": 78,
+            "particles": 192,
+            "rain": 42,
+            "snow": 150,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.173208236694336,
+              -2.3018252849578857,
+              1.7295572757720947
+            ]
+          },
+          {
+            "frame": 79,
+            "particles": 192,
+            "rain": 38,
+            "snow": 154,
+            "max_error": 5.276997883107981e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.169835090637207,
+              -2.2986714839935303,
+              1.6974740028381348
+            ]
+          },
+          {
+            "frame": 80,
+            "particles": 192,
+            "rain": 35,
+            "snow": 157,
+            "max_error": 5.912780762784564e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.166159152984619,
+              -2.2953994274139404,
+              1.6653903722763062
+            ]
+          },
+          {
+            "frame": 81,
+            "particles": 192,
+            "rain": 32,
+            "snow": 160,
+            "max_error": 8.837382008408667e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1621696949005127,
+              -2.292018413543701,
+              1.6333070993423462
+            ]
+          },
+          {
+            "frame": 82,
+            "particles": 192,
+            "rain": 29,
+            "snow": 163,
+            "max_error": 5.404154448385157e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1578567028045654,
+              -2.2885375022888184,
+              1.6012238264083862
+            ]
+          },
+          {
+            "frame": 83,
+            "particles": 192,
+            "rain": 26,
+            "snow": 166,
+            "max_error": 6.421407063861295e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1532113552093506,
+              -2.284966230392456,
+              1.5691405534744263
+            ]
+          },
+          {
+            "frame": 84,
+            "particles": 192,
+            "rain": 22,
+            "snow": 170,
+            "max_error": 5.276997883107981e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1482255458831787,
+              -2.2813146114349365,
+              1.5370571613311768
+            ]
+          },
+          {
+            "frame": 85,
+            "particles": 192,
+            "rain": 19,
+            "snow": 173,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1428921222686768,
+              -2.277592182159424,
+              1.5049738883972168
+            ]
+          },
+          {
+            "frame": 86,
+            "particles": 192,
+            "rain": 16,
+            "snow": 176,
+            "max_error": 7.692972832096245e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.137205123901367,
+              -2.2738096714019775,
+              1.4728906154632568
+            ]
+          },
+          {
+            "frame": 87,
+            "particles": 192,
+            "rain": 13,
+            "snow": 179,
+            "max_error": 3.9418538388957813e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1311590671539307,
+              -2.26997709274292,
+              1.4408073425292969
+            ]
+          },
+          {
+            "frame": 88,
+            "particles": 192,
+            "rain": 10,
+            "snow": 182,
+            "max_error": 7.375081381155724e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1247496604919434,
+              -2.2661051750183105,
+              1.4087238311767578
+            ]
+          },
+          {
+            "frame": 89,
+            "particles": 192,
+            "rain": 6,
+            "snow": 186,
+            "max_error": 5.912780762784564e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.117974281311035,
+              -2.26220440864563,
+              1.3766404390335083
+            ]
+          },
+          {
+            "frame": 90,
+            "particles": 192,
+            "rain": 3,
+            "snow": 189,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.110830068588257,
+              -2.2582852840423584,
+              1.3445571660995483
+            ]
+          },
+          {
+            "frame": 91,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.103316068649292,
+              -2.254359006881714,
+              1.3124738931655884
+            ]
+          },
+          {
+            "frame": 92,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 3.9418538477775655e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.0954322814941406,
+              -2.2504360675811768,
+              1.2803905010223389
+            ]
+          },
+          {
+            "frame": 93,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.768371586472142e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.087179183959961,
+              -2.2465271949768066,
+              1.248307228088379
+            ]
+          },
+          {
+            "frame": 94,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.078558921813965,
+              -2.242643117904663,
+              1.216223955154419
+            ]
+          },
+          {
+            "frame": 95,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.0695738792419434,
+              -2.2387945652008057,
+              1.1841404438018799
+            ]
+          },
+          {
+            "frame": 96,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.0602283477783203,
+              -2.234992027282715,
+              1.15205717086792
+            ]
+          },
+          {
+            "frame": 97,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 3.9418538388957813e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.0505270957946777,
+              -2.231245994567871,
+              1.11997389793396
+            ]
+          },
+          {
+            "frame": 98,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.040475845336914,
+              -2.2275664806365967,
+              1.0878905057907104
+            ]
+          },
+          {
+            "frame": 99,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.030081272125244,
+              -2.223963975906372,
+              1.0558072328567505
+            ]
+          },
+          {
+            "frame": 100,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.0193512439727783,
+              -2.2204480171203613,
+              1.023723840713501
+            ]
+          },
+          {
+            "frame": 101,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.5140584381542226e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.008294105529785,
+              -2.2170283794403076,
+              0.9916406273841858
+            ]
+          },
+          {
+            "frame": 102,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 3.9418538388957813e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.996919870376587,
+              -2.213714599609375,
+              0.959557294845581
+            ]
+          },
+          {
+            "frame": 103,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.985238552093506,
+              -2.210515260696411,
+              0.927473783493042
+            ]
+          },
+          {
+            "frame": 104,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 5.912780762784564e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.9732613563537598,
+              -2.207439661026001,
+              0.895390510559082
+            ]
+          },
+          {
+            "frame": 105,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.961000680923462,
+              -2.204496145248413,
+              0.8633071780204773
+            ]
+          },
+          {
+            "frame": 106,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.9484689235687256,
+              -2.201692581176758,
+              0.8312238454818726
+            ]
+          },
+          {
+            "frame": 107,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 3.9418538477775655e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.9356799125671387,
+              -2.1990365982055664,
+              0.7991405725479126
+            ]
+          },
+          {
+            "frame": 108,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.768371586472142e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.9226479530334473,
+              -2.19653582572937,
+              0.7670572996139526
+            ]
+          },
+          {
+            "frame": 109,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.9093875885009766,
+              -2.1941967010498047,
+              0.7349739670753479
+            ]
+          },
+          {
+            "frame": 110,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.8959147930145264,
+              -2.192025899887085,
+              0.7028904557228088
+            ]
+          },
+          {
+            "frame": 111,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.8822455406188965,
+              -2.1900293827056885,
+              0.6708071231842041
+            ]
+          },
+          {
+            "frame": 112,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 3.9418538388957813e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.868396520614624,
+              -2.1882123947143555,
+              0.6387238502502441
+            ]
+          },
+          {
+            "frame": 113,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.8543848991394043,
+              -2.186580181121826,
+              0.6066405773162842
+            ]
+          },
+          {
+            "frame": 114,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.259745280954519e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.84022855758667,
+              -2.1851372718811035,
+              0.5745572447776794
+            ]
+          },
+          {
+            "frame": 115,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.8259451389312744,
+              -2.183887243270874,
+              0.5424739122390747
+            ]
+          },
+          {
+            "frame": 116,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.5140584381542226e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.8115532398223877,
+              -2.1828339099884033,
+              0.5103906393051147
+            ]
+          },
+          {
+            "frame": 117,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 3.9418538388957813e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.7970714569091797,
+              -2.1819796562194824,
+              0.4783073365688324
+            ]
+          },
+          {
+            "frame": 118,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 5.404154457266941e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.7825183868408203,
+              -2.1813275814056396,
+              0.44622379541397095
+            ]
+          },
+          {
+            "frame": 119,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 5.276997887548873e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.767913341522217,
+              -2.1808786392211914,
+              0.4141404926776886
+            ]
+          },
+          {
+            "frame": 120,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.196166996095485e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -2.7532761096954346,
+              -2.1806347370147705,
+              0.38205718994140625
+            ]
+          },
+          {
+            "frame": 121,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "max_error": 4.7047933016131083e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.648625373840332,
+              -2.180596113204956,
+              4.199974060058594
+            ]
+          },
+          {
+            "frame": 122,
+            "particles": 192,
+            "rain": 3,
+            "snow": 189,
+            "max_error": 6.23067220040241e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.6339807510375977,
+              -2.1807632446289062,
+              4.167890548706055
+            ]
+          },
+          {
+            "frame": 123,
+            "particles": 192,
+            "rain": 6,
+            "snow": 186,
+            "max_error": 4.450480153295189e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.619361400604248,
+              -2.1811351776123047,
+              4.135807514190674
+            ]
+          },
+          {
+            "frame": 124,
+            "particles": 192,
+            "rain": 10,
+            "snow": 182,
+            "max_error": 5.912780762784564e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.6047868728637695,
+              -2.181711435317993,
+              4.103724002838135
+            ]
+          },
+          {
+            "frame": 125,
+            "particles": 192,
+            "rain": 13,
+            "snow": 179,
+            "max_error": 6.484985366483897e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.590276002883911,
+              -2.182490110397339,
+              4.071640968322754
+            ]
+          },
+          {
+            "frame": 126,
+            "particles": 192,
+            "rain": 16,
+            "snow": 176,
+            "max_error": 6.739298514801817e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.57584810256958,
+              -2.18346905708313,
+              4.039557456970215
+            ]
+          },
+          {
+            "frame": 127,
+            "particles": 192,
+            "rain": 19,
+            "snow": 173,
+            "max_error": 7.947285980414165e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.5615220069885254,
+              -2.184645652770996,
+              4.007474422454834
+            ]
+          },
+          {
+            "frame": 128,
+            "particles": 192,
+            "rain": 22,
+            "snow": 170,
+            "max_error": 9.155273446026513e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.5473155975341797,
+              -2.186016798019409,
+              3.975390911102295
+            ]
+          },
+          {
+            "frame": 129,
+            "particles": 192,
+            "rain": 26,
+            "snow": 166,
+            "max_error": 1.0299682626779827e-06,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.533247470855713,
+              -2.1875784397125244,
+              3.9433069229125977
+            ]
+          },
+          {
+            "frame": 130,
+            "particles": 192,
+            "rain": 29,
+            "snow": 163,
+            "max_error": 9.091695156726587e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.5193355083465576,
+              -2.189326763153076,
+              3.911223888397217
+            ]
+          },
+          {
+            "frame": 131,
+            "particles": 192,
+            "rain": 32,
+            "snow": 160,
+            "max_error": 8.837382008408667e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.505596876144409,
+              -2.191256523132324,
+              3.8791403770446777
+            ]
+          },
+          {
+            "frame": 132,
+            "particles": 192,
+            "rain": 35,
+            "snow": 157,
+            "max_error": 7.120768228396912e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.492048501968384,
+              -2.1933627128601074,
+              3.847057342529297
+            ]
+          },
+          {
+            "frame": 133,
+            "particles": 192,
+            "rain": 38,
+            "snow": 154,
+            "max_error": 5.467732746566867e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.4787068367004395,
+              -2.1956393718719482,
+              3.814973831176758
+            ]
+          },
+          {
+            "frame": 134,
+            "particles": 192,
+            "rain": 42,
+            "snow": 150,
+            "max_error": 6.167093915543376e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.4655873775482178,
+              -2.19808030128479,
+              3.782890796661377
+            ]
+          },
+          {
+            "frame": 135,
+            "particles": 192,
+            "rain": 45,
+            "snow": 147,
+            "max_error": 7.375081381155724e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.4527056217193604,
+              -2.200678825378418,
+              3.750807285308838
+            ]
+          },
+          {
+            "frame": 136,
+            "particles": 192,
+            "rain": 48,
+            "snow": 144,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.440075635910034,
+              -2.203428030014038,
+              3.718724250793457
+            ]
+          },
+          {
+            "frame": 137,
+            "particles": 192,
+            "rain": 51,
+            "snow": 141,
+            "max_error": 6.23067220040241e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.4277117252349854,
+              -2.20632004737854,
+              3.686640739440918
+            ]
+          },
+          {
+            "frame": 138,
+            "particles": 192,
+            "rain": 54,
+            "snow": 138,
+            "max_error": 5.97635905208449e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.4156267642974854,
+              -2.2093470096588135,
+              3.654557228088379
+            ]
+          },
+          {
+            "frame": 139,
+            "particles": 192,
+            "rain": 58,
+            "snow": 134,
+            "max_error": 6.23067220040241e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.4038333892822266,
+              -2.212500810623169,
+              3.622474193572998
+            ]
+          },
+          {
+            "frame": 140,
+            "particles": 192,
+            "rain": 61,
+            "snow": 131,
+            "max_error": 6.484985366483897e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.3923425674438477,
+              -2.215772867202759,
+              3.590390682220459
+            ]
+          },
+          {
+            "frame": 141,
+            "particles": 192,
+            "rain": 64,
+            "snow": 128,
+            "max_error": 7.692972832096245e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.3811655044555664,
+              -2.219153881072998,
+              3.558307647705078
+            ]
+          },
+          {
+            "frame": 142,
+            "particles": 192,
+            "rain": 67,
+            "snow": 125,
+            "max_error": 7.947285980414165e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.370311737060547,
+              -2.222634792327881,
+              3.526224136352539
+            ]
+          },
+          {
+            "frame": 143,
+            "particles": 192,
+            "rain": 70,
+            "snow": 122,
+            "max_error": 9.155273446026513e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.359790325164795,
+              -2.226206064224243,
+              3.494141101837158
+            ]
+          },
+          {
+            "frame": 144,
+            "particles": 192,
+            "rain": 74,
+            "snow": 118,
+            "max_error": 1.0299682626779827e-06,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.349609375,
+              -2.2298576831817627,
+              3.462057113647461
+            ]
+          },
+          {
+            "frame": 145,
+            "particles": 192,
+            "rain": 77,
+            "snow": 115,
+            "max_error": 9.091695156726587e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.339776039123535,
+              -2.2335801124572754,
+              3.42997407913208
+            ]
+          },
+          {
+            "frame": 146,
+            "particles": 192,
+            "rain": 80,
+            "snow": 112,
+            "max_error": 8.837382008408667e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.330296516418457,
+              -2.2373626232147217,
+              3.397890567779541
+            ]
+          },
+          {
+            "frame": 147,
+            "particles": 192,
+            "rain": 83,
+            "snow": 109,
+            "max_error": 8.583068860090748e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.321176052093506,
+              -2.2411952018737793,
+              3.365807056427002
+            ]
+          },
+          {
+            "frame": 148,
+            "particles": 192,
+            "rain": 86,
+            "snow": 106,
+            "max_error": 7.375081381155724e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.3124184608459473,
+              -2.2450671195983887,
+              3.333724021911621
+            ]
+          },
+          {
+            "frame": 149,
+            "particles": 192,
+            "rain": 90,
+            "snow": 102,
+            "max_error": 7.120768228396912e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.304027557373047,
+              -2.2489678859710693,
+              3.301640510559082
+            ]
+          },
+          {
+            "frame": 150,
+            "particles": 192,
+            "rain": 93,
+            "snow": 99,
+            "max_error": 7.375081381155724e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2960050106048584,
+              -2.252887010574341,
+              3.269557476043701
+            ]
+          },
+          {
+            "frame": 151,
+            "particles": 192,
+            "rain": 96,
+            "snow": 96,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2883522510528564,
+              -2.2568132877349854,
+              3.237473964691162
+            ]
+          },
+          {
+            "frame": 152,
+            "particles": 192,
+            "rain": 99,
+            "snow": 93,
+            "max_error": 6.23067220040241e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.28106951713562,
+              -2.2607362270355225,
+              3.2053909301757812
+            ]
+          },
+          {
+            "frame": 153,
+            "particles": 192,
+            "rain": 102,
+            "snow": 90,
+            "max_error": 5.97635905208449e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.274156093597412,
+              -2.2646450996398926,
+              3.173307418823242
+            ]
+          },
+          {
+            "frame": 154,
+            "particles": 192,
+            "rain": 106,
+            "snow": 86,
+            "max_error": 6.23067220040241e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2676095962524414,
+              -2.268529176712036,
+              3.1412243843078613
+            ]
+          },
+          {
+            "frame": 155,
+            "particles": 192,
+            "rain": 109,
+            "snow": 83,
+            "max_error": 6.484985366483897e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.261427879333496,
+              -2.2723777294158936,
+              3.1091408729553223
+            ]
+          },
+          {
+            "frame": 156,
+            "particles": 192,
+            "rain": 112,
+            "snow": 80,
+            "max_error": 7.692972832096245e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2556066513061523,
+              -2.2761802673339844,
+              3.077057361602783
+            ]
+          },
+          {
+            "frame": 157,
+            "particles": 192,
+            "rain": 115,
+            "snow": 77,
+            "max_error": 7.947285980414165e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2501413822174072,
+              -2.279926300048828,
+              3.0449743270874023
+            ]
+          },
+          {
+            "frame": 158,
+            "particles": 192,
+            "rain": 118,
+            "snow": 74,
+            "max_error": 9.155273446026513e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.245026111602783,
+              -2.2836058139801025,
+              3.0128908157348633
+            ]
+          },
+          {
+            "frame": 159,
+            "particles": 192,
+            "rain": 122,
+            "snow": 70,
+            "max_error": 1.0299682626779827e-06,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2402539253234863,
+              -2.287208318710327,
+              2.980807304382324
+            ]
+          },
+          {
+            "frame": 160,
+            "particles": 192,
+            "rain": 125,
+            "snow": 67,
+            "max_error": 9.091695156726587e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2358171939849854,
+              -2.290724277496338,
+              2.948723793029785
+            ]
+          },
+          {
+            "frame": 161,
+            "particles": 192,
+            "rain": 128,
+            "snow": 64,
+            "max_error": 8.837382008408667e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2317075729370117,
+              -2.2941439151763916,
+              2.9166407585144043
+            ]
+          },
+          {
+            "frame": 162,
+            "particles": 192,
+            "rain": 131,
+            "snow": 61,
+            "max_error": 8.583068860090748e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2279152870178223,
+              -2.297457695007324,
+              2.8845572471618652
+            ]
+          },
+          {
+            "frame": 163,
+            "particles": 192,
+            "rain": 134,
+            "snow": 58,
+            "max_error": 7.375081381155724e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2244298458099365,
+              -2.300656795501709,
+              2.852473735809326
+            ]
+          },
+          {
+            "frame": 164,
+            "particles": 192,
+            "rain": 138,
+            "snow": 54,
+            "max_error": 7.120768228396912e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.221240282058716,
+              -2.303732395172119,
+              2.8203907012939453
+            ]
+          },
+          {
+            "frame": 165,
+            "particles": 192,
+            "rain": 141,
+            "snow": 51,
+            "max_error": 7.375081376714832e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.218334436416626,
+              -2.306676149368286,
+              2.7883071899414062
+            ]
+          },
+          {
+            "frame": 166,
+            "particles": 192,
+            "rain": 144,
+            "snow": 48,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2156994342803955,
+              -2.3094797134399414,
+              2.7562241554260254
+            ]
+          },
+          {
+            "frame": 167,
+            "particles": 192,
+            "rain": 147,
+            "snow": 45,
+            "max_error": 6.23067220040241e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2133216857910156,
+              -2.312135696411133,
+              2.7241406440734863
+            ]
+          },
+          {
+            "frame": 168,
+            "particles": 192,
+            "rain": 150,
+            "snow": 42,
+            "max_error": 5.97635905208449e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2111873626708984,
+              -2.314636468887329,
+              2.6920576095581055
+            ]
+          },
+          {
+            "frame": 169,
+            "particles": 192,
+            "rain": 154,
+            "snow": 38,
+            "max_error": 6.23067220040241e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2092807292938232,
+              -2.3169755935668945,
+              2.6599740982055664
+            ]
+          },
+          {
+            "frame": 170,
+            "particles": 192,
+            "rain": 157,
+            "snow": 35,
+            "max_error": 7.438659683778326e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2075870037078857,
+              -2.3191463947296143,
+              2.6278910636901855
+            ]
+          },
+          {
+            "frame": 171,
+            "particles": 192,
+            "rain": 160,
+            "snow": 32,
+            "max_error": 7.692972832096245e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.206089496612549,
+              -2.3211429119110107,
+              2.5958075523376465
+            ]
+          },
+          {
+            "frame": 172,
+            "particles": 192,
+            "rain": 163,
+            "snow": 29,
+            "max_error": 7.947285980414165e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2047717571258545,
+              -2.3229598999023438,
+              2.5637240409851074
+            ]
+          },
+          {
+            "frame": 173,
+            "particles": 192,
+            "rain": 166,
+            "snow": 26,
+            "max_error": 9.155273446026513e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.2036166191101074,
+              -2.324592113494873,
+              2.5316410064697266
+            ]
+          },
+          {
+            "frame": 174,
+            "particles": 192,
+            "rain": 170,
+            "snow": 22,
+            "max_error": 1.0299682626779827e-06,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.202606439590454,
+              -2.3260350227355957,
+              2.4995570182800293
+            ]
+          },
+          {
+            "frame": 175,
+            "particles": 192,
+            "rain": 173,
+            "snow": 19,
+            "max_error": 9.091695156726587e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.201723337173462,
+              -2.327285051345825,
+              2.4674739837646484
+            ]
+          },
+          {
+            "frame": 176,
+            "particles": 192,
+            "rain": 176,
+            "snow": 16,
+            "max_error": 8.837382008408667e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.200948476791382,
+              -2.328338384628296,
+              2.4353904724121094
+            ]
+          },
+          {
+            "frame": 177,
+            "particles": 192,
+            "rain": 179,
+            "snow": 13,
+            "max_error": 8.583068860090748e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.200263738632202,
+              -2.329192638397217,
+              2.4033074378967285
+            ]
+          },
+          {
+            "frame": 178,
+            "particles": 192,
+            "rain": 182,
+            "snow": 10,
+            "max_error": 7.375081381155724e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1996500492095947,
+              -2.3298447132110596,
+              2.3712239265441895
+            ]
+          },
+          {
+            "frame": 179,
+            "particles": 192,
+            "rain": 186,
+            "snow": 6,
+            "max_error": 7.120768228396912e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.1990880966186523,
+              -2.330293655395508,
+              2.3391406536102295
+            ]
+          },
+          {
+            "frame": 180,
+            "particles": 192,
+            "rain": 189,
+            "snow": 3,
+            "max_error": 5.912780762784564e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.198559045791626,
+              -2.3305375576019287,
+              2.3070573806762695
+            ]
+          },
+          {
+            "frame": 181,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -3.6515111923217773,
+              -2.2555861473083496,
+              4.1999735832214355
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group": "derived-task-wind-minus08-density-half",
+      "status": "PASS",
+      "actual": {
+        "task": "Change only Wind Drift to -0.8 and Density to 0.5, retain mode animation; inspect frame61.",
+        "source_controls_restored": true,
+        "frames_checked": 1,
+        "sampled_particles": 96,
+        "wind": -0.8,
+        "density": 0.5,
+        "max_coordinate_error": 5.658467614466645e-07,
+        "per_frame": [
+          {
+            "frame": 61,
+            "particles": 96,
+            "rain": 48,
+            "snow": 48,
+            "max_error": 5.658467614466645e-07,
+            "first_seed_id": 0,
+            "first_seed_xyz": [
+              -4.218329429626465,
+              -2.330576181411743,
+              2.2749738693237305
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group": "wind-density-boundary-replay",
+      "status": "PASS",
+      "actual": {
+        "cases": [
+          {
+            "frames_checked": 6,
+            "sampled_particles": 1152,
+            "wind": -2.0,
+            "density": 1.0,
+            "max_coordinate_error": 6.390736748684844e-07,
+            "per_frame": [
+              {
+                "frame": 1,
+                "particles": 192,
+                "rain": 192,
+                "snow": 0,
+                "max_error": 4.069010417495633e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.658412218093872,
+                  -2.2555861473083496,
+                  4.1999735832214355
+                ]
+              },
+              {
+                "frame": 31,
+                "particles": 192,
+                "rain": 192,
+                "snow": 0,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -4.658412456512451,
+                  -2.2555861473083496,
+                  2.2749738693237305
+                ]
+              },
+              {
+                "frame": 61,
+                "particles": 192,
+                "rain": 96,
+                "snow": 96,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -5.062704563140869,
+                  -2.330576181411743,
+                  2.2749738693237305
+                ]
+              },
+              {
+                "frame": 91,
+                "particles": 192,
+                "rain": 0,
+                "snow": 192,
+                "max_error": 6.286791656151536e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -5.895477294921875,
+                  -2.254359006881714,
+                  1.3124738931655884
+                ]
+              },
+              {
+                "frame": 121,
+                "particles": 192,
+                "rain": 0,
+                "snow": 192,
+                "max_error": 6.390736748684844e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.6582868099212646,
+                  -2.180596113204956,
+                  4.199974060058594
+                ]
+              },
+              {
+                "frame": 181,
+                "particles": 192,
+                "rain": 192,
+                "snow": 0,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.658412456512451,
+                  -2.2555861473083496,
+                  4.1999735832214355
+                ]
+              }
+            ]
+          },
+          {
+            "frames_checked": 5,
+            "sampled_particles": 960,
+            "wind": 0.0,
+            "density": 1.0,
+            "max_coordinate_error": 5.658467614466645e-07,
+            "per_frame": [
+              {
+                "frame": 1,
+                "particles": 192,
+                "rain": 192,
+                "snow": 0,
+                "max_error": 4.069010417495633e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.6532039642333984,
+                  -2.2555861473083496,
+                  4.1999735832214355
+                ]
+              },
+              {
+                "frame": 61,
+                "particles": 192,
+                "rain": 96,
+                "snow": 96,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.6554129123687744,
+                  -2.330576181411743,
+                  2.2749738693237305
+                ]
+              },
+              {
+                "frame": 91,
+                "particles": 192,
+                "rain": 0,
+                "snow": 192,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.7881858348846436,
+                  -2.254359006881714,
+                  1.3124738931655884
+                ]
+              },
+              {
+                "frame": 121,
+                "particles": 192,
+                "rain": 0,
+                "snow": 192,
+                "max_error": 4.7047933016131083e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.6509952545166016,
+                  -2.180596113204956,
+                  4.199974060058594
+                ]
+              },
+              {
+                "frame": 181,
+                "particles": 192,
+                "rain": 192,
+                "snow": 0,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.6532039642333984,
+                  -2.2555861473083496,
+                  4.1999735832214355
+                ]
+              }
+            ]
+          },
+          {
+            "frames_checked": 6,
+            "sampled_particles": 1152,
+            "wind": 2.0,
+            "density": 1.0,
+            "max_coordinate_error": 5.992767384555009e-07,
+            "per_frame": [
+              {
+                "frame": 1,
+                "particles": 192,
+                "rain": 192,
+                "snow": 0,
+                "max_error": 4.069010417495633e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.647995710372925,
+                  -2.2555861473083496,
+                  4.1999735832214355
+                ]
+              },
+              {
+                "frame": 31,
+                "particles": 192,
+                "rain": 192,
+                "snow": 0,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -2.6479954719543457,
+                  -2.2555861473083496,
+                  2.2749738693237305
+                ]
+              },
+              {
+                "frame": 61,
+                "particles": 192,
+                "rain": 96,
+                "snow": 96,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -2.2481212615966797,
+                  -2.330576181411743,
+                  2.2749738693237305
+                ]
+              },
+              {
+                "frame": 91,
+                "particles": 192,
+                "rain": 0,
+                "snow": 192,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -1.680894136428833,
+                  -2.254359006881714,
+                  1.3124738931655884
+                ]
+              },
+              {
+                "frame": 121,
+                "particles": 192,
+                "rain": 0,
+                "snow": 192,
+                "max_error": 5.992767384555009e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.6437036991119385,
+                  -2.180596113204956,
+                  4.199974060058594
+                ]
+              },
+              {
+                "frame": 181,
+                "particles": 192,
+                "rain": 192,
+                "snow": 0,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.6479954719543457,
+                  -2.2555861473083496,
+                  4.1999735832214355
+                ]
+              }
+            ]
+          },
+          {
+            "frames_checked": 4,
+            "sampled_particles": 0,
+            "wind": 0.65,
+            "density": 0.0,
+            "max_coordinate_error": 0,
+            "per_frame": [
+              {
+                "frame": 1,
+                "particles": 0,
+                "rain": 0,
+                "snow": 0,
+                "max_error": 0.0
+              },
+              {
+                "frame": 61,
+                "particles": 0,
+                "rain": 0,
+                "snow": 0,
+                "max_error": 0.0
+              },
+              {
+                "frame": 91,
+                "particles": 0,
+                "rain": 0,
+                "snow": 0,
+                "max_error": 0.0
+              },
+              {
+                "frame": 181,
+                "particles": 0,
+                "rain": 0,
+                "snow": 0,
+                "max_error": 0.0
+              }
+            ]
+          },
+          {
+            "frames_checked": 3,
+            "sampled_particles": 288,
+            "wind": 0.65,
+            "density": 0.5,
+            "max_coordinate_error": 5.658467614466645e-07,
+            "per_frame": [
+              {
+                "frame": 1,
+                "particles": 96,
+                "rain": 96,
+                "snow": 0,
+                "max_error": 4.069010417495633e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.6515111923217773,
+                  -2.2555861473083496,
+                  4.1999735832214355
+                ]
+              },
+              {
+                "frame": 91,
+                "particles": 96,
+                "rain": 0,
+                "snow": 96,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.103316068649292,
+                  -2.254359006881714,
+                  1.3124738931655884
+                ]
+              },
+              {
+                "frame": 181,
+                "particles": 96,
+                "rain": 96,
+                "snow": 0,
+                "max_error": 5.658467614466645e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.6515111923217773,
+                  -2.2555861473083496,
+                  4.1999735832214355
+                ]
+              }
+            ]
+          },
+          {
+            "frames_checked": 2,
+            "sampled_particles": 2,
+            "wind": 0.65,
+            "density": 0.0026041666666666665,
+            "max_coordinate_error": 3.751118979877788e-07,
+            "per_frame": [
+              {
+                "frame": 1,
+                "particles": 1,
+                "rain": 1,
+                "snow": 0,
+                "max_error": 3.751118979877788e-07,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.6515111923217773,
+                  -2.2555861473083496,
+                  4.1999735832214355
+                ]
+              },
+              {
+                "frame": 91,
+                "particles": 1,
+                "rain": 0,
+                "snow": 1,
+                "max_error": 6.516774497811184e-08,
+                "first_seed_id": 0,
+                "first_seed_xyz": [
+                  -3.103316068649292,
+                  -2.254359006881714,
+                  1.3124738931655884
+                ]
+              }
+            ]
+          }
+        ],
+        "inclusive_density_threshold": true,
+        "strict_snow_split": true
+      }
+    },
+    {
+      "group": "realized-glyph-geometry-and-materials",
+      "status": "PASS",
+      "actual": {
+        "realized_geometry_cases": [
+          {
+            "frame": 1,
+            "wind": 0.65,
+            "density": 1.0,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "vertices": 2304,
+            "polygons": 3840,
+            "material_face_counts": {
+              "Luminous rain strokes": 3840
+            },
+            "per_seed_geometry": {
+              "realized_seed_groups": 192,
+              "checked_rain": 192,
+              "checked_snow": 0,
+              "max_bbox_center_error": 4.069010417495633e-07,
+              "max_snow_branch_extent_error": 0.0,
+              "rain_long_to_short_variance_range": [
+                40.81874789060592,
+                40.81917256775326
+              ],
+              "rain_max_axis_cross_correlation": 9.92079065236804e-06
+            }
+          },
+          {
+            "frame": 31,
+            "wind": 0.65,
+            "density": 1.0,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "vertices": 2304,
+            "polygons": 3840,
+            "material_face_counts": {
+              "Luminous rain strokes": 3840
+            },
+            "per_seed_geometry": {
+              "realized_seed_groups": 192,
+              "checked_rain": 192,
+              "checked_snow": 0,
+              "max_bbox_center_error": 5.658467614466645e-07,
+              "max_snow_branch_extent_error": 0.0,
+              "rain_long_to_short_variance_range": [
+                40.81874789060592,
+                40.819172567753256
+              ],
+              "rain_max_axis_cross_correlation": 9.92079065241937e-06
+            }
+          },
+          {
+            "frame": 61,
+            "wind": 0.65,
+            "density": 1.0,
+            "particles": 192,
+            "rain": 96,
+            "snow": 96,
+            "vertices": 3456,
+            "polygons": 3648,
+            "material_face_counts": {
+              "Fresh pearlescent snow": 1728,
+              "Luminous rain strokes": 1920
+            },
+            "per_seed_geometry": {
+              "realized_seed_groups": 192,
+              "checked_rain": 96,
+              "checked_snow": 96,
+              "max_bbox_center_error": 5.658467614466645e-07,
+              "max_snow_branch_extent_error": 3.888984100586246e-07,
+              "rain_long_to_short_variance_range": [
+                40.81874789060592,
+                40.81917256775326
+              ],
+              "rain_max_axis_cross_correlation": 9.88724155277885e-06
+            }
+          },
+          {
+            "frame": 91,
+            "wind": 0.65,
+            "density": 1.0,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "vertices": 4608,
+            "polygons": 3456,
+            "material_face_counts": {
+              "Fresh pearlescent snow": 3456
+            },
+            "per_seed_geometry": {
+              "realized_seed_groups": 192,
+              "checked_rain": 0,
+              "checked_snow": 192,
+              "max_bbox_center_error": 5.658467614466645e-07,
+              "max_snow_branch_extent_error": 3.7047956187932773e-07
+            }
+          },
+          {
+            "frame": 121,
+            "wind": 0.65,
+            "density": 1.0,
+            "particles": 192,
+            "rain": 0,
+            "snow": 192,
+            "vertices": 4608,
+            "polygons": 3456,
+            "material_face_counts": {
+              "Fresh pearlescent snow": 3456
+            },
+            "per_seed_geometry": {
+              "realized_seed_groups": 192,
+              "checked_rain": 0,
+              "checked_snow": 192,
+              "max_bbox_center_error": 4.7047933016131083e-07,
+              "max_snow_branch_extent_error": 3.7047956187932773e-07
+            }
+          },
+          {
+            "frame": 181,
+            "wind": 0.65,
+            "density": 1.0,
+            "particles": 192,
+            "rain": 192,
+            "snow": 0,
+            "vertices": 2304,
+            "polygons": 3840,
+            "material_face_counts": {
+              "Luminous rain strokes": 3840
+            },
+            "per_seed_geometry": {
+              "realized_seed_groups": 192,
+              "checked_rain": 192,
+              "checked_snow": 0,
+              "max_bbox_center_error": 5.658467614466645e-07,
+              "max_snow_branch_extent_error": 0.0,
+              "rain_long_to_short_variance_range": [
+                40.81874789060592,
+                40.81917256775326
+              ],
+              "rain_max_axis_cross_correlation": 9.920790652355995e-06
+            }
+          },
+          {
+            "frame": 61,
+            "wind": -0.8,
+            "density": 0.5,
+            "particles": 96,
+            "rain": 48,
+            "snow": 48,
+            "vertices": 1728,
+            "polygons": 1824,
+            "material_face_counts": {
+              "Fresh pearlescent snow": 864,
+              "Luminous rain strokes": 960
+            },
+            "per_seed_geometry": {
+              "realized_seed_groups": 96,
+              "checked_rain": 48,
+              "checked_snow": 48,
+              "max_bbox_center_error": 5.658467614466645e-07,
+              "max_snow_branch_extent_error": 3.7047956187932773e-07,
+              "rain_long_to_short_variance_range": [
+                40.8187679063513,
+                40.819172567753256
+              ],
+              "rain_max_axis_cross_correlation": 9.887241552626781e-06
+            }
+          },
+          {
+            "frame": 61,
+            "wind": 0.65,
+            "density": 0.0,
+            "particles": 0,
+            "rain": 0,
+            "snow": 0,
+            "vertices": 0,
+            "polygons": 0,
+            "material_face_counts": {},
+            "per_seed_geometry": {
+              "realized_seed_groups": 0,
+              "checked_rain": 0,
+              "checked_snow": 0
+            }
+          }
+        ],
+        "scope": "actual evaluated mesh topology/materials; not an artistic/physical correctness claim"
+      }
+    },
+    {
+      "group": "resources-scene-editable-inputs",
+      "status": "PASS",
+      "actual": {
+        "linked_libraries": 0,
+        "external_input_paths": 0,
+        "packed_images": [],
+        "system_or_non_input_exemptions": [],
+        "camera": "Field station / camera",
+        "lights": [
+          "Sunset softbox",
+          "Arctic rim",
+          "Frontal fill",
+          "Detail neutral panel wash"
+        ]
+      }
+    },
+    {
+      "group": "immutable-source",
+      "status": "PASS",
+      "actual": {
+        "sha256": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239"
+      }
+    }
+  ],
+  "sha256_after": "657f16960cda4c1c25186a452a17c630eeba687623f39e56b999e36e420aa239",
+  "summary": {
+    "passed": 9,
+    "total": 9
+  }
+}

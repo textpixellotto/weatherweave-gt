@@ -1,0 +1,25 @@
+PASS safe-native-reopen
+FAIL editable-seeds-independent-attributes : seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005
+PASS native-GN-graph-controller-animation
+FAIL 181-frame-full-density-analytic-flow : seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005
+FAIL derived-task-wind-minus08-density-half : seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005
+FAIL wind-density-boundary-replay : seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005
+FAIL realized-glyph-geometry-and-materials : seed 0 analytic attributes: [0.1276041716337204, 0.0026041667442768812, 0.0026041667442768812] != [0.0026041666666666665, 0.0026041666666666665, 0.0026041666666666665]; err=0.125000005
+PASS resources-scene-editable-inputs
+PASS immutable-source
+SUMMARY {'passed': 4, 'total': 9}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "WeatherWeave-R2.blend"
+Traceback (most recent call last):
+  File "validate_weather.py", line 466, in <module>
+    main()
+  File "validate_weather.py", line 463, in main
+    need(output["summary"]["passed"]==output["summary"]["total"],"independent validation failed")
+  File "validate_weather.py", line 30, in need
+    if not ok: raise ValidationError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValidationError: independent validation failed
+
+Error: script failed, file: 'validate_weather.py', exiting.
+
+Blender quit

@@ -1,0 +1,6 @@
+Info: Saved as "learner-wrong-density.blend"
+SAVED_NEW_LEARNER {"source": "WeatherWeave-R2.blend", "source_sha256_before": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7", "source_sha256_after": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7", "learner": "learner-wrong-density.blend", "learner_sha256": "e8d40f38da1afc807260616d9f659dddc4418786327703a1fc6ddd2ab2af07ff", "Wind Drift": -0.8, "Density": 0.05, "frame": 61}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "<isolated-workspace>/WeatherWeave-R2.blend"
+
+Blender quit

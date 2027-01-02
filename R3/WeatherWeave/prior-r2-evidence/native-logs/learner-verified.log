@@ -1,0 +1,12 @@
+FIXED INPUT LAYOUT PASS efb285b022ede3be4614691a597e0cd63c4618207e541852154b01ffe7a612c8
+PASS safe-background-reopen
+PASS saved-answer-controls-and-original-animation
+PASS saved-derived-frame-61-actual-points
+PASS saved-realized-glyph-geometry
+PASS saved-ground-derivation
+PASS immutable-saved-learner
+SUMMARY {'passed': 6, 'total': 6}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "<isolated-workspace>/proof/learner.blend"
+
+Blender quit

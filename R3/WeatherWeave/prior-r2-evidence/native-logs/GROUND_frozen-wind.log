@@ -1,0 +1,16 @@
+SURFACE frozen-wind 4/6 [8.10943453055657e-07, 1.1026859283447266e-06]
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "<isolated-workspace>/WeatherWeave-R2.blend"
+Traceback (most recent call last):
+  File "<isolated-workspace>/WeatherWeave/checks/ground_verify.py", line 119, in <module>
+    run()
+  File "<isolated-workspace>/WeatherWeave/checks/ground_verify.py", line 118, in run
+    need(result["all_passed"],"Ground response checks failed")
+  File "<isolated-workspace>/WeatherWeave/checks/ground_verify.py", line 8, in need
+    if not b: raise AssertionError(s)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Ground response checks failed
+
+Error: script failed, file: 'checks/ground_verify.py', exiting.
+
+Blender quit

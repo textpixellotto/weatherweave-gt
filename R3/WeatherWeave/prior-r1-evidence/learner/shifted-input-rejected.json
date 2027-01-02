@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "stage": "fixed-input-layout-precondition",
+  "observation": {
+    "original_layout_sha256": "efb285b022ede3be4614691a597e0cd63c4618207e541852154b01ffe7a612c8",
+    "observed_layout_sha256": "0cc71e50acf4f03566536534eb364512f83e9ea7b06889bc0a31125a6e8625f0",
+    "original_object_transform": true
+  }
+}

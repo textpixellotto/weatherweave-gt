@@ -1,0 +1,72 @@
+{
+  "audit": "independent discrete teaching ground QA; not meteorological or hydrological simulation validation",
+  "blend": "WeatherWeave-R2.blend",
+  "sha256_before": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "negative_control": "ribbon-muted",
+  "groups": [
+    {
+      "group": "safe-native-reopen",
+      "status": "PASS",
+      "actual": {
+        "version": "4.5.3 LTS",
+        "autoexec_disabled": true
+      }
+    },
+    {
+      "group": "editable-catchment-ribbon-source",
+      "status": "PASS",
+      "actual": {
+        "catchment_source_vertices": 351,
+        "ribbon_source_vertices": 255,
+        "ribbon_source_polygons": 192,
+        "basins": [
+          0,
+          1,
+          2
+        ],
+        "center_vertex_indices": [
+          58,
+          175,
+          292
+        ]
+      }
+    },
+    {
+      "group": "native-repeat-zone-and-sampler-graph",
+      "status": "FAIL",
+      "reason": "native GN stage is missing or disabled: 04 • Sample drainage and ripple"
+    },
+    {
+      "group": "181-frame-all-samples-water-balance-and-ribbon-geometry",
+      "status": "FAIL",
+      "reason": "frame 1 basin0 runoff ribbon point: actual [-1.8949999809265137, -0.6499999761581421, 0.24799999594688416] expected [-1.786353722584, -0.65, 0.24783417425896287]; error 0.108646258"
+    },
+    {
+      "group": "wind-density-boundary-cases",
+      "status": "FAIL",
+      "reason": "frame 1 basin0 runoff ribbon point: actual [-1.8949999809265137, -0.6499999761581421, 0.24799999594688416] expected [-1.79067603328, -0.65, 0.24772136631611033]; error 0.104323948"
+    },
+    {
+      "group": "nonsequential-frame-replay-no-history-leak",
+      "status": "FAIL",
+      "reason": "frame 181 basin0 runoff ribbon point: actual [-1.8949999809265137, -0.6499999761581421, 0.24799999594688416] expected [-1.8729195357752992, -0.65, 0.25499088001477077]; error 0.0220804452"
+    },
+    {
+      "group": "last-tick-custom-snow-only",
+      "status": "FAIL",
+      "reason": "frame 61 basin0 runoff ribbon point: actual [-1.8949999809265137, -0.6499999761581421, 0.24799999594688416] expected [-1.8377138617718132, -0.65, 0.24371205304411267]; error 0.0572861192"
+    },
+    {
+      "group": "immutable-source",
+      "status": "PASS",
+      "actual": {
+        "sha256": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7"
+      }
+    }
+  ],
+  "sha256_after": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "summary": {
+    "passed": 3,
+    "total": 8
+  }
+}

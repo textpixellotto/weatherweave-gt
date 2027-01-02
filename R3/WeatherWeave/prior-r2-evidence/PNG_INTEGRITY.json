@@ -1,0 +1,21 @@
+{
+  "verified_unchanged_pixels": 4,
+  "keyframes": [
+    {
+      "frame": 1,
+      "pixels_sha256": "1311b12fc26037f4e90881f4c07dabca6ab7c3b840b0bdc433f3ac2d19830763"
+    },
+    {
+      "frame": 61,
+      "pixels_sha256": "2a342f5db78c46e8da4749b00fc9037ab5e06604757308c9eba22fc0d6063fd6"
+    },
+    {
+      "frame": 91,
+      "pixels_sha256": "d21a438ba0bfe0fa1f92ccc47eb258133e241e0f0892ed91d3445c7272d6926b"
+    },
+    {
+      "frame": 151,
+      "pixels_sha256": "7408915feab138b76e092df35735ddc4da58ccfcce1bedeb385a727eee27c4d3"
+    }
+  ]
+}

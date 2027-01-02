@@ -1,0 +1,5 @@
+changed-capture: 181-frame-all-samples-water-balance-and-ribbon-geometry expected FAIL -> FAIL exit=1 caught=True
+ground-muted: native-repeat-zone-and-sampler-graph expected FAIL -> FAIL exit=1 caught=True
+ribbon-muted: 181-frame-all-samples-water-balance-and-ribbon-geometry expected FAIL -> FAIL exit=1 caught=True
+wrong-ground-driver: native-repeat-zone-and-sampler-graph expected FAIL -> FAIL exit=1 caught=True
+SUMMARY 4 / 4 source unchanged True

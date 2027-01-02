@@ -1,0 +1,93 @@
+{
+  "audit": "Independent analytic native Blender weather prototype; not official/customer acceptance",
+  "blend": "WeatherWeave-R2.blend",
+  "sha256_before": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "negative_control": "flow-muted",
+  "groups": [
+    {
+      "group": "safe-native-reopen",
+      "status": "PASS",
+      "actual": {
+        "version": "4.5.3 LTS",
+        "autoexec_disabled": true,
+        "frames": [
+          1,
+          181
+        ],
+        "fps": 30
+      }
+    },
+    {
+      "group": "editable-seeds-independent-attributes",
+      "status": "PASS",
+      "actual": {
+        "editable_seed_count": 192,
+        "xy_bounds": [
+          [
+            -3.865467071533203,
+            3.854851484298706
+          ],
+          [
+            -2.3719141483306885,
+            2.3584980964660645
+          ]
+        ],
+        "declared_phase_split_order_formula_match": true
+      }
+    },
+    {
+      "group": "native-GN-graph-controller-animation",
+      "status": "FAIL",
+      "reason": "missing active native GN 01 · Native analytic flow"
+    },
+    {
+      "group": "181-frame-full-density-analytic-flow",
+      "status": "FAIL",
+      "reason": "Editable stratified field seeds: expected POINT BOOLEAN attribute wx_snow"
+    },
+    {
+      "group": "derived-task-wind-minus08-density-half",
+      "status": "FAIL",
+      "reason": "f61 count: actual 192 expected 96"
+    },
+    {
+      "group": "wind-density-boundary-replay",
+      "status": "FAIL",
+      "reason": "Editable stratified field seeds: expected POINT BOOLEAN attribute wx_snow"
+    },
+    {
+      "group": "realized-glyph-geometry-and-materials",
+      "status": "FAIL",
+      "reason": "Editable stratified field seeds: expected POINT BOOLEAN attribute wx_snow"
+    },
+    {
+      "group": "resources-scene-editable-inputs",
+      "status": "PASS",
+      "actual": {
+        "linked_libraries": 0,
+        "external_input_paths": 0,
+        "packed_images": [],
+        "system_or_non_input_exemptions": [],
+        "camera": "Field station / camera",
+        "lights": [
+          "Sunset softbox",
+          "Arctic rim",
+          "Frontal fill",
+          "Detail neutral panel wash"
+        ]
+      }
+    },
+    {
+      "group": "immutable-source",
+      "status": "PASS",
+      "actual": {
+        "sha256": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7"
+      }
+    }
+  ],
+  "sha256_after": "3f064bad598b802b5e274fdbeacbbe63de21ae7e5e6d4efbc4fdd226059944d7",
+  "summary": {
+    "passed": 4,
+    "total": 9
+  }
+}

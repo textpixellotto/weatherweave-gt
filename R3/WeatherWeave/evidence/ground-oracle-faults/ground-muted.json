@@ -1,0 +1,72 @@
+{
+  "audit": "independent discrete teaching ground QA; not meteorological or hydrological simulation validation",
+  "blend": "WeatherWeave-R3-native453.blend",
+  "sha256_before": "9ed959491fc23c9248607956d112e6333eaaff082b42cc747b193d1d72b49e3a",
+  "negative_control": "ground-muted",
+  "groups": [
+    {
+      "group": "safe-native-reopen",
+      "status": "PASS",
+      "actual": {
+        "version": "4.5.3 LTS",
+        "autoexec_disabled": true
+      }
+    },
+    {
+      "group": "editable-catchment-ribbon-source",
+      "status": "PASS",
+      "actual": {
+        "catchment_source_vertices": 351,
+        "ribbon_source_vertices": 255,
+        "ribbon_source_polygons": 192,
+        "basins": [
+          0,
+          1,
+          2
+        ],
+        "center_vertex_indices": [
+          58,
+          175,
+          292
+        ]
+      }
+    },
+    {
+      "group": "native-repeat-zone-and-sampler-graph",
+      "status": "FAIL",
+      "reason": "native GN stage is missing or disabled: 03 • Accumulation, melt and runoff"
+    },
+    {
+      "group": "181-frame-all-samples-water-balance-and-ribbon-geometry",
+      "status": "FAIL",
+      "reason": "missing POINT FLOAT wx_snowpack"
+    },
+    {
+      "group": "wind-density-boundary-cases",
+      "status": "FAIL",
+      "reason": "missing POINT FLOAT wx_snowpack"
+    },
+    {
+      "group": "nonsequential-frame-replay-no-history-leak",
+      "status": "FAIL",
+      "reason": "missing POINT FLOAT wx_snowpack"
+    },
+    {
+      "group": "last-tick-custom-snow-only",
+      "status": "FAIL",
+      "reason": "missing POINT FLOAT wx_snowpack"
+    },
+    {
+      "group": "immutable-source",
+      "status": "PASS",
+      "actual": {
+        "sha256": "9ed959491fc23c9248607956d112e6333eaaff082b42cc747b193d1d72b49e3a"
+      }
+    }
+  ],
+  "sha256_after": "9ed959491fc23c9248607956d112e6333eaaff082b42cc747b193d1d72b49e3a",
+  "summary": {
+    "passed": 3,
+    "total": 8
+  }
+}

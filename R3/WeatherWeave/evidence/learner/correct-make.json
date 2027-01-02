@@ -1,0 +1,10 @@
+{
+  "source": "WeatherWeave-R3-native453.blend",
+  "source_sha256_before": "9ed959491fc23c9248607956d112e6333eaaff082b42cc747b193d1d72b49e3a",
+  "source_sha256_after": "9ed959491fc23c9248607956d112e6333eaaff082b42cc747b193d1d72b49e3a",
+  "learner": "learner.blend",
+  "learner_sha256": "3ca81aa5c42d4513f9ea69b5976ddfb1a5714a32e5e7f3730f4a228e58dd05fd",
+  "Wind Drift": -0.8,
+  "Density": 0.5,
+  "frame": 61
+}
